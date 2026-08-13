@@ -4,288 +4,233 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Dr. Umm-e-Laila — Computer Scientist & Researcher</title>
-<meta name="description" content="Dr. Umm-e-Laila — Associate Professor, HEC Approved Supervisor, and Postdoc Researcher. 20+ years in computer engineering, AI/ML, and open-source software research with 50+ peer-reviewed publications." />
+<meta name="description" content="Dr. Umm-e-Laila — Associate Professor, HEC Approved Supervisor, and Postdoc Researcher. 20+ years in computer engineering, AI/ML, and open-source software research with 56 peer-reviewed publications." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 <style>
   :root{
-    --ink:#141d29;
-    --ink-2:#0e1620;
-    --panel:#1a2533;
-    --panel-2:#202d3d;
-    --line:rgba(198,210,224,.12);
-    --line-strong:rgba(198,210,224,.22);
-    --paper:#ece7db;
-    --fg:#cdd6e0;
-    --muted:#8592a3;
-    --brass:#c9a24b;
-    --brass-dim:#a5823a;
-    --verd:#57b4a8;
-    --verd-dim:#3c8b81;
-    --maxw:1180px;
-    --font-display:"Fraunces",Georgia,serif;
-    --font-body:"Instrument Sans",system-ui,sans-serif;
-    --font-mono:"Space Mono",ui-monospace,monospace;
+    --bg:#ffffff;
+    --bg-alt:#f7f5fd;
+    --ink:#161225;
+    --ink-soft:#302a44;
+    --muted:#6d6683;
+    --line:#ece7f7;
+    --line-2:#e0d8f4;
+    --purple:#6d28d9;
+    --purple-600:#7c3aed;
+    --purple-bright:#8b5cf6;
+    --purple-50:#f3effe;
+    --purple-100:#eae2fd;
+    --maxw:1160px;
+    --display:"Space Grotesk",system-ui,sans-serif;
+    --body:"Inter",system-ui,sans-serif;
+    --mono:"Space Mono",ui-monospace,monospace;
   }
-  *{box-sizing:border-box;margin:0;padding:0}
+  *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
-    background:var(--ink);
-    color:var(--fg);
-    font-family:var(--font-body);
-    font-size:16px;
-    line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
+    background:var(--bg);color:var(--ink);font-family:var(--body);
+    font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;
   }
   a{color:inherit;text-decoration:none}
-  ::selection{background:var(--brass);color:var(--ink-2)}
+  ::selection{background:var(--purple);color:#fff}
 
-  /* ---------- utility ---------- */
   .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  section{padding:clamp(72px,10vw,140px) 0;position:relative}
+
   .eyebrow{
-    font-family:var(--font-mono);
-    font-size:.72rem;
-    letter-spacing:.28em;
-    text-transform:uppercase;
-    color:var(--brass);
-    display:inline-flex;
-    align-items:center;
-    gap:.7em;
+    font-family:var(--mono);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--purple);display:inline-flex;align-items:center;gap:.7em;font-weight:700;
   }
-  .eyebrow::before{content:"";width:26px;height:1px;background:var(--brass);opacity:.6}
-  h2.section-title{
-    font-family:var(--font-display);
-    font-weight:400;
-    font-size:clamp(2rem,4.4vw,3.2rem);
-    line-height:1.02;
-    color:var(--paper);
-    letter-spacing:-.015em;
-    margin:.5rem 0 0;
+  .eyebrow::before{content:"";width:22px;height:2px;background:var(--purple);border-radius:2px}
+  h2.title{
+    font-family:var(--display);font-weight:700;font-size:clamp(2.3rem,5.4vw,4rem);
+    line-height:1.02;letter-spacing:-.03em;margin:.7rem 0 0;color:var(--ink);
   }
-  section{padding:clamp(70px,9vw,120px) 0;position:relative}
-  .lede{color:var(--muted);max-width:60ch;font-size:1.05rem;margin-top:1.1rem}
+  .lede{color:var(--muted);max-width:60ch;font-size:1.08rem;margin-top:1.2rem}
 
-  /* ---------- nav ---------- */
-  nav{
-    position:sticky;top:0;z-index:50;
-    backdrop-filter:blur(12px);
-    background:rgba(14,22,32,.72);
-    border-bottom:1px solid var(--line);
-  }
-  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
-  .brand{font-family:var(--font-display);font-weight:600;font-size:1.12rem;color:var(--paper);letter-spacing:-.01em}
-  .brand span{color:var(--brass)}
-  .nav-links{display:flex;gap:26px;font-size:.86rem;font-weight:500}
-  .nav-links a{color:var(--muted);transition:color .2s;position:relative;padding:4px 0}
-  .nav-links a:hover{color:var(--paper)}
-  .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;height:1px;width:0;background:var(--brass);transition:width .25s}
-  .nav-links a:hover::after{width:100%}
-  .nav-toggle{display:none;background:none;border:1px solid var(--line-strong);color:var(--paper);border-radius:8px;padding:8px 12px;font-family:var(--font-mono);font-size:.8rem;cursor:pointer}
+  /* ---- nav ---- */
+  nav{position:sticky;top:0;z-index:60;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px}
+  .brand{font-family:var(--display);font-weight:700;font-size:1.15rem;letter-spacing:-.02em}
+  .brand span{color:var(--purple)}
+  .nav-right{display:flex;align-items:center;gap:28px}
+  .nav-links{display:flex;gap:26px;font-size:.9rem;font-weight:500}
+  .nav-links a{color:var(--muted);transition:color .2s}
+  .nav-links a:hover{color:var(--ink)}
+  .nav-social{display:flex;gap:14px}
+  .nav-social a{color:var(--muted);display:grid;place-items:center;transition:.2s}
+  .nav-social a:hover{color:var(--purple);transform:translateY(-2px)}
+  .nav-toggle{display:none;background:none;border:1px solid var(--line-2);border-radius:9px;padding:8px 12px;font-family:var(--mono);font-size:.78rem;cursor:pointer;color:var(--ink)}
 
-  /* ---------- hero ---------- */
-  .hero{padding-top:clamp(48px,7vw,86px);padding-bottom:clamp(40px,6vw,70px);position:relative}
-  .hero-grid{display:grid;grid-template-columns:1.55fr .95fr;gap:56px;align-items:center}
+  /* ---- hero ---- */
+  .hero{position:relative;overflow:hidden}
+  .hero::before{
+    content:"";position:absolute;top:-180px;right:-160px;width:560px;height:560px;border-radius:50%;
+    background:radial-gradient(circle,rgba(124,58,237,.14),rgba(124,58,237,0) 68%);z-index:0;
+  }
+  .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;
+    padding-top:clamp(40px,6vw,72px);padding-bottom:clamp(50px,7vw,90px)}
+  .status-row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+  .meta-label{font-family:var(--mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+  .pill{display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;color:var(--purple);
+    background:var(--purple-50);border:1px solid var(--purple-100);border-radius:40px;padding:7px 14px}
+  .pill .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.18);animation:pulse 2.2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
   .hero h1{
-    font-family:var(--font-display);
-    font-weight:400;
-    font-size:clamp(3.1rem,8vw,6.2rem);
-    line-height:.92;
-    letter-spacing:-.03em;
-    color:var(--paper);
-    margin:1.1rem 0 0;
+    font-family:var(--display);font-weight:700;font-size:clamp(3rem,7.8vw,6rem);line-height:.94;
+    letter-spacing:-.045em;margin:1.6rem 0 0;
   }
-  .hero h1 em{font-style:italic;color:var(--brass);font-weight:300}
-  .role{
-    margin-top:1.4rem;font-size:1.15rem;color:var(--fg);max-width:48ch;
-  }
-  .role b{color:var(--paper);font-weight:600}
-  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:2rem}
-  .btn{
-    font-family:var(--font-body);font-weight:600;font-size:.92rem;
-    padding:13px 22px;border-radius:10px;cursor:pointer;transition:.2s;
-    display:inline-flex;align-items:center;gap:9px;border:1px solid transparent;
-  }
-  .btn-primary{background:var(--brass);color:var(--ink-2)}
-  .btn-primary:hover{background:var(--paper);transform:translateY(-2px)}
-  .btn-ghost{border-color:var(--line-strong);color:var(--paper)}
-  .btn-ghost:hover{border-color:var(--brass);color:var(--brass);transform:translateY(-2px)}
+  .hero h1 .accent{color:var(--purple);display:block}
+  .hero-intro{color:var(--muted);font-size:1.14rem;max-width:46ch;margin-top:1.6rem}
+  .hero-cta{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:2.2rem}
+  .btn{font-family:var(--body);font-weight:600;font-size:.95rem;padding:15px 26px;border-radius:12px;
+    cursor:pointer;transition:.22s;display:inline-flex;align-items:center;gap:10px;border:1px solid transparent}
+  .btn-primary{background:var(--purple);color:#fff;box-shadow:0 12px 28px -12px rgba(109,40,217,.6)}
+  .btn-primary:hover{background:var(--purple-600);transform:translateY(-3px);box-shadow:0 18px 34px -14px rgba(109,40,217,.7)}
+  .scroll-hint{font-family:var(--mono);font-size:.76rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:inline-flex;align-items:center;gap:9px}
+  .scroll-hint .ln{width:34px;height:1px;background:var(--line-2);position:relative;overflow:hidden}
+  .scroll-hint .ln::after{content:"";position:absolute;inset:0;background:var(--purple);animation:slide 2s infinite}
+  @keyframes slide{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
 
-  .portrait-frame{position:relative;justify-self:center}
-  .portrait-frame .ring{
-    position:absolute;inset:-14px;border:1px solid var(--brass);border-radius:50%;opacity:.5;
-  }
-  .portrait-frame .ring.two{inset:-26px;border-color:var(--verd);opacity:.25}
-  .portrait{
-    width:min(320px,72vw);aspect-ratio:1;border-radius:50%;object-fit:cover;
-    border:2px solid var(--line-strong);
-    filter:grayscale(.15) contrast(1.02);
-    box-shadow:0 30px 70px -30px rgba(0,0,0,.7);
-  }
-  .badge{
-    position:absolute;bottom:6px;left:50%;transform:translateX(-50%);
-    background:var(--ink-2);border:1px solid var(--brass);color:var(--brass);
-    font-family:var(--font-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
-    padding:7px 14px;border-radius:40px;white-space:nowrap;
-  }
+  .hero-photo{position:relative;justify-self:center}
+  .hero-photo .blob{position:absolute;inset:-8%;background:linear-gradient(135deg,var(--purple),var(--purple-bright));border-radius:32% 68% 60% 40%/45% 45% 55% 55%;filter:blur(2px);opacity:.16;animation:morph 12s ease-in-out infinite}
+  @keyframes morph{0%,100%{border-radius:32% 68% 60% 40%/45% 45% 55% 55%}50%{border-radius:60% 40% 35% 65%/55% 60% 40% 45%}}
+  .hero-photo img{position:relative;width:min(330px,74vw);aspect-ratio:4/4.4;object-fit:cover;border-radius:22px;
+    border:1px solid var(--line-2);box-shadow:0 40px 80px -34px rgba(60,30,120,.45)}
+  .photo-tag{position:absolute;bottom:-14px;left:-14px;background:#fff;border:1px solid var(--line-2);border-radius:14px;
+    padding:12px 16px;box-shadow:0 20px 40px -20px rgba(60,30,120,.35)}
+  .photo-tag .n{font-family:var(--display);font-weight:700;font-size:1.1rem;color:var(--purple)}
+  .photo-tag .l{font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-top:2px}
 
-  /* ---------- stat band ---------- */
-  .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink-2)}
-  .stats-inner{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
-  .stat{padding:34px 24px;border-right:1px solid var(--line)}
-  .stat:last-child{border-right:none}
-  .stat .num{font-family:var(--font-display);font-size:clamp(2rem,4vw,2.9rem);color:var(--paper);font-weight:400;line-height:1}
-  .stat .num b{color:var(--brass);font-weight:400}
-  .stat .lbl{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+  /* ---- about / stats ---- */
+  #about{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:2.4rem;align-items:start}
+  .about-body p{color:var(--ink-soft);margin-bottom:1.1rem}
+  .about-body p:first-child{font-size:1.24rem;color:var(--ink);line-height:1.5;font-weight:500}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;transition:.22s}
+  .stat:hover{border-color:var(--line-2);transform:translateY(-4px);box-shadow:0 24px 44px -28px rgba(60,30,120,.4)}
+  .stat .num{font-family:var(--display);font-weight:700;font-size:2.6rem;line-height:1;color:var(--purple)}
+  .stat .lbl{font-size:.9rem;color:var(--muted);margin-top:10px;font-weight:500}
 
-  /* ---------- about ---------- */
-  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:3rem;align-items:start}
-  .about-body p{margin-bottom:1.1rem;color:var(--fg)}
-  .about-body p:first-child{font-size:1.18rem;color:var(--paper);line-height:1.5}
-  .highlights{list-style:none;display:grid;gap:2px}
-  .highlights li{
-    display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline;
-  }
-  .highlights li .mk{font-family:var(--font-mono);color:var(--verd);font-size:.8rem;flex-shrink:0;padding-top:2px}
-  .highlights li span{color:var(--fg);font-size:.98rem}
+  /* ---- experience ---- */
+  .exp-list{margin-top:3rem;display:grid;gap:18px}
+  .exp{display:grid;grid-template-columns:200px 1fr;gap:30px;background:#fff;border:1px solid var(--line);
+    border-radius:18px;padding:30px;transition:.22s}
+  .exp:hover{border-color:var(--line-2);box-shadow:0 24px 48px -30px rgba(60,30,120,.4)}
+  .exp .when{font-family:var(--mono);font-size:.82rem;color:var(--purple);letter-spacing:.03em}
+  .exp .when .org{display:block;font-family:var(--display);font-size:1.35rem;color:var(--ink);font-weight:700;margin-top:10px;letter-spacing:-.02em;line-height:1.1}
+  .exp .role{font-weight:600;color:var(--ink);font-size:1.05rem}
+  .exp .role .type{color:var(--muted);font-weight:500;font-size:.9rem;margin-left:8px}
+  .exp ul{list-style:none;margin:14px 0 0;display:grid;gap:9px}
+  .exp li{color:var(--ink-soft);font-size:.96rem;padding-left:20px;position:relative}
+  .exp li::before{content:"";position:absolute;left:0;top:10px;width:7px;height:7px;border-radius:50%;background:var(--purple-bright)}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .tag{font-size:.78rem;font-weight:500;color:var(--purple);background:var(--purple-50);
+    border:1px solid var(--purple-100);border-radius:8px;padding:6px 11px}
 
-  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:2.4rem}
-  .chip{
-    font-size:.82rem;font-weight:500;padding:8px 15px;border-radius:40px;
-    border:1px solid var(--line-strong);color:var(--fg);background:var(--panel);
-    transition:.2s;
-  }
-  .chip:hover{border-color:var(--verd);color:var(--verd)}
+  /* ---- education ---- */
+  #education{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .edu-list{margin-top:3rem;display:grid;gap:2px}
+  .edu{display:grid;grid-template-columns:150px 1fr;gap:30px;padding:26px 0;border-top:1px solid var(--line-2);align-items:baseline}
+  .edu .yr{font-family:var(--mono);font-size:.84rem;color:var(--purple);letter-spacing:.04em}
+  .edu .inst{font-family:var(--display);font-size:1.3rem;font-weight:700;color:var(--ink);letter-spacing:-.02em}
+  .edu .deg{color:var(--ink-soft);margin-top:4px}
+  .edu .th{color:var(--muted);font-size:.9rem;margin-top:6px;font-style:italic}
 
-  /* ---------- timeline ---------- */
-  .timeline{margin-top:3rem;border-left:1px solid var(--line-strong);padding-left:0}
-  .tl-item{position:relative;padding:0 0 40px 40px}
-  .tl-item::before{
-    content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;
-    background:var(--ink);border:2px solid var(--brass);
-  }
-  .tl-item.now::before{background:var(--brass);box-shadow:0 0 0 5px rgba(201,162,75,.15)}
-  .tl-when{font-family:var(--font-mono);font-size:.76rem;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
-  .tl-role{font-family:var(--font-display);font-size:1.4rem;color:var(--paper);font-weight:500;margin:5px 0 3px;line-height:1.15}
-  .tl-org{color:var(--verd);font-weight:500;font-size:.98rem}
-  .tl-note{color:var(--muted);font-size:.92rem;margin-top:8px;max-width:60ch}
+  /* ---- focus / expertise ---- */
+  .focus-grid{margin-top:3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .focus{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;transition:.22s}
+  .focus:hover{border-color:var(--purple-100);transform:translateY(-4px);box-shadow:0 24px 44px -30px rgba(60,30,120,.4)}
+  .focus .fi{width:42px;height:42px;border-radius:11px;background:var(--purple-50);display:grid;place-items:center;color:var(--purple);margin-bottom:16px}
+  .focus h3{font-family:var(--display);font-size:1.12rem;font-weight:700;letter-spacing:-.01em}
+  .focus p{color:var(--muted);font-size:.92rem;margin-top:8px}
 
-  /* ---------- publications ---------- */
-  .pub-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px}
-  .pub-controls{display:flex;flex-direction:column;gap:16px;margin-top:2.6rem}
-  .filters{display:flex;flex-wrap:wrap;gap:8px}
-  .filter{
-    font-family:var(--font-mono);font-size:.76rem;letter-spacing:.04em;
-    padding:9px 15px;border-radius:8px;cursor:pointer;transition:.18s;
-    border:1px solid var(--line-strong);background:transparent;color:var(--muted);
-  }
-  .filter .c{color:var(--brass);margin-left:6px}
-  .filter:hover{color:var(--paper);border-color:var(--line-strong)}
-  .filter.active{background:var(--brass);color:var(--ink-2);border-color:var(--brass)}
-  .filter.active .c{color:var(--ink-2);opacity:.7}
+  /* ---- publications ---- */
+  .pub-controls{display:flex;flex-direction:column;gap:16px;margin-top:2.8rem}
+  .filters{display:flex;flex-wrap:wrap;gap:9px}
+  .filter{font-family:var(--mono);font-size:.76rem;padding:10px 15px;border-radius:9px;cursor:pointer;
+    transition:.18s;border:1px solid var(--line-2);background:#fff;color:var(--muted)}
+  .filter .c{color:var(--purple);margin-left:6px;font-weight:700}
+  .filter:hover{color:var(--ink);border-color:var(--purple-100)}
+  .filter.active{background:var(--purple);color:#fff;border-color:var(--purple)}
+  .filter.active .c{color:#fff;opacity:.75}
   .search-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
-  .search{
-    flex:1;min-width:240px;display:flex;align-items:center;gap:10px;
-    background:var(--panel);border:1px solid var(--line-strong);border-radius:10px;padding:0 14px;
-  }
-  .search input{
-    flex:1;background:none;border:none;outline:none;color:var(--paper);
-    font-family:var(--font-body);font-size:.95rem;padding:13px 0;
-  }
+  .search{flex:1;min-width:240px;display:flex;align-items:center;gap:10px;background:#fff;
+    border:1px solid var(--line-2);border-radius:11px;padding:0 15px;transition:.2s}
+  .search:focus-within{border-color:var(--purple);box-shadow:0 0 0 4px var(--purple-50)}
+  .search input{flex:1;background:none;border:none;outline:none;color:var(--ink);font-family:var(--body);font-size:.95rem;padding:14px 0}
   .search input::placeholder{color:var(--muted)}
   .search svg{flex-shrink:0;stroke:var(--muted)}
-  .count-tag{font-family:var(--font-mono);font-size:.8rem;color:var(--muted);white-space:nowrap}
-  .count-tag b{color:var(--brass)}
-
-  .pub-list{margin-top:14px;border-top:1px solid var(--line)}
-  .pub{
-    display:grid;grid-template-columns:52px 1fr auto;gap:22px;align-items:baseline;
-    padding:22px 4px;border-bottom:1px solid var(--line);
-    transition:background .2s,padding .2s;
-  }
-  .pub:hover{background:var(--panel);padding-left:14px;padding-right:14px}
-  .pub .idx{font-family:var(--font-mono);font-size:.8rem;color:var(--brass)}
-  .pub .body .ttl{color:var(--paper);font-weight:500;font-size:1.04rem;line-height:1.35}
+  .count-tag{font-family:var(--mono);font-size:.8rem;color:var(--muted);white-space:nowrap}
+  .count-tag b{color:var(--purple)}
+  .pub-list{margin-top:16px;border-top:1px solid var(--line)}
+  .pub{display:grid;grid-template-columns:48px 1fr auto;gap:22px;align-items:baseline;padding:22px 6px;
+    border-bottom:1px solid var(--line);transition:.2s}
+  .pub:hover{background:var(--bg-alt);padding-left:16px;padding-right:16px;border-radius:12px}
+  .pub .idx{font-family:var(--mono);font-size:.82rem;color:var(--purple)}
+  .pub .body .ttl{color:var(--ink);font-weight:600;font-size:1.04rem;line-height:1.35}
   .pub .body .meta{color:var(--muted);font-size:.9rem;margin-top:5px}
-  .pub .body .meta .venue{color:var(--verd)}
-  .pub .tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:220px}
-  .ptag{
-    font-family:var(--font-mono);font-size:.66rem;letter-spacing:.04em;
-    padding:4px 8px;border-radius:5px;border:1px solid var(--line-strong);color:var(--muted);white-space:nowrap;
-  }
-  .ptag.hec{color:var(--brass);border-color:rgba(201,162,75,.4)}
-  .ptag.if{color:var(--verd);border-color:rgba(87,180,168,.35)}
-  .ptag.yr{color:var(--fg)}
-  .empty{padding:50px 0;text-align:center;color:var(--muted);font-family:var(--font-mono);font-size:.9rem}
+  .pub .body .meta .venue{color:var(--purple-600);font-weight:500}
+  .pub .ptags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:220px}
+  .ptag{font-family:var(--mono);font-size:.66rem;padding:4px 8px;border-radius:6px;border:1px solid var(--line-2);color:var(--muted);white-space:nowrap}
+  .ptag.hec{color:var(--purple);border-color:var(--purple-100);background:var(--purple-50)}
+  .ptag.if{color:#0f766e;border-color:#cceae5;background:#effbf9}
+  .ptag.yr{color:var(--ink-soft);font-weight:700}
+  .empty{padding:50px 0;text-align:center;color:var(--muted);font-family:var(--mono);font-size:.9rem}
 
-  /* ---------- two-col cards (editorial / awards) ---------- */
-  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:3rem}
-  .card{
-    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;
-    transition:.22s;
-  }
-  .card:hover{border-color:var(--line-strong);transform:translateY(-3px)}
-  .card .k{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);display:flex;justify-content:space-between;align-items:center;gap:12px}
-  .card .k .if{color:var(--verd)}
-  .card .t{color:var(--paper);font-weight:500;margin-top:12px;font-size:1.02rem;line-height:1.4}
-  .card .s{color:var(--muted);font-size:.88rem;margin-top:8px}
+  /* ---- contact ---- */
+  #contact{background:var(--bg-alt);border-top:1px solid var(--line)}
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:2.6rem;align-items:start}
+  .contact-lead p{color:var(--ink-soft);font-size:1.05rem;margin-bottom:1.4rem}
+  .contact-direct{display:grid;gap:12px;margin-top:1.6rem}
+  .cd{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--line);border-radius:13px;padding:16px 18px;transition:.2s}
+  .cd:hover{border-color:var(--purple-100);transform:translateX(4px)}
+  .cd .ci{width:38px;height:38px;border-radius:10px;background:var(--purple-50);display:grid;place-items:center;color:var(--purple);flex-shrink:0}
+  .cd .ck{font-family:var(--mono);font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .cd .cv{font-weight:600;color:var(--ink);font-size:.95rem}
+  form{display:grid;gap:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px}
+  .field label{display:block;font-family:var(--mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .field input,.field textarea{width:100%;background:var(--bg-alt);border:1px solid var(--line-2);border-radius:11px;
+    padding:13px 15px;font-family:var(--body);font-size:.96rem;color:var(--ink);outline:none;transition:.2s;resize:vertical}
+  .field input:focus,.field textarea:focus{border-color:var(--purple);box-shadow:0 0 0 4px var(--purple-50);background:#fff}
+  form .btn-primary{justify-content:center;width:100%;margin-top:4px}
 
-  .honors{margin-top:3rem;display:grid;gap:2px}
-  .honor{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
-  .honor .yr{font-family:var(--font-mono);font-size:.82rem;color:var(--brass);letter-spacing:.04em}
-  .honor .d b{color:var(--paper);font-weight:600}
-  .honor .d{color:var(--fg)}
+  /* ---- footer ---- */
+  footer{background:#fff;border-top:1px solid var(--line);padding:44px 0}
+  .foot-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}
+  .foot-inner .fb{font-family:var(--display);font-weight:700;font-size:1.2rem}
+  .foot-inner .fb span{color:var(--purple)}
+  .foot-inner .fm{font-family:var(--mono);font-size:.74rem;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
 
-  /* ---------- creds / refs ---------- */
-  .creds-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:3rem;align-items:start}
-  .cred-list{list-style:none;display:grid;gap:2px}
-  .cred-list li{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-top:1px solid var(--line);align-items:baseline}
-  .cred-list li .name{color:var(--paper);font-weight:500}
-  .cred-list li .id{font-family:var(--font-mono);font-size:.78rem;color:var(--muted)}
-  .ref-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:14px}
-  .ref-card .rn{font-family:var(--font-display);font-size:1.15rem;color:var(--paper);font-weight:500}
-  .ref-card .ra{color:var(--muted);font-size:.9rem;margin-top:4px}
-  .ref-card .re{font-family:var(--font-mono);font-size:.82rem;color:var(--verd);margin-top:8px;display:inline-block}
-  .ref-card .re:hover{color:var(--brass)}
-
-  /* ---------- footer ---------- */
-  footer{border-top:1px solid var(--line);background:var(--ink-2);padding:48px 0 40px}
-  .foot-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
-  .foot-inner .fb{font-family:var(--font-display);font-size:1.3rem;color:var(--paper)}
-  .foot-inner .fb span{color:var(--brass)}
-  .foot-inner .fmeta{font-family:var(--font-mono);font-size:.76rem;color:var(--muted);letter-spacing:.05em}
-
-  /* reveal */
-  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
 
-  /* ---------- responsive ---------- */
-  @media(max-width:900px){
-    .hero-grid{grid-template-columns:1fr;gap:40px}
-    .portrait-frame{order:-1}
-    .about-grid,.creds-grid{grid-template-columns:1fr;gap:36px}
-    .stats-inner{grid-template-columns:repeat(2,1fr)}
-    .stat:nth-child(2){border-right:none}
-    .stat{border-bottom:1px solid var(--line)}
-    .cards{grid-template-columns:1fr}
+  @media(max-width:920px){
+    .hero-inner{grid-template-columns:1fr;gap:44px}
+    .hero-photo{order:-1;justify-self:start}
+    .about-grid,.contact-grid{grid-template-columns:1fr;gap:38px}
+    .focus-grid{grid-template-columns:1fr 1fr}
+    .exp{grid-template-columns:1fr;gap:16px}
   }
   @media(max-width:620px){
     .wrap{padding:0 20px}
-    .nav-links{display:none}
-    .nav-links.open{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--ink-2);flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 20px}
-    .nav-links.open a{padding:13px 0;border-bottom:1px solid var(--line)}
+    .nav-links,.nav-social{display:none}
+    .nav-links.open{display:flex;position:absolute;top:70px;left:0;right:0;background:#fff;flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:6px 20px}
+    .nav-links.open a{padding:14px 0;border-bottom:1px solid var(--line)}
     .nav-toggle{display:block}
-    .stats-inner{grid-template-columns:1fr 1fr}
-    .pub{grid-template-columns:34px 1fr;gap:14px}
-    .pub .tags{grid-column:2;justify-content:flex-start;max-width:none;margin-top:8px}
-    .honor{grid-template-columns:1fr;gap:6px}
-    .honor .yr{order:-1}
+    .stats{grid-template-columns:1fr 1fr}
+    .focus-grid{grid-template-columns:1fr}
+    .edu{grid-template-columns:1fr;gap:6px}
+    .pub{grid-template-columns:32px 1fr;gap:14px}
+    .pub .ptags{grid-column:2;justify-content:flex-start;max-width:none;margin-top:8px}
   }
   @media(prefers-reduced-motion:reduce){
-    *{scroll-behavior:auto!important}
+    *{scroll-behavior:auto!important;animation:none!important}
     .reveal{opacity:1;transform:none;transition:none}
-    .btn:hover,.card:hover,.chip:hover{transform:none}
+    .btn:hover,.stat:hover,.focus:hover,.exp:hover,.cd:hover{transform:none}
   }
 </style>
 </head>
@@ -294,207 +239,249 @@
 <nav>
   <div class="wrap nav-inner">
     <a href="#top" class="brand">Umm-e-<span>Laila</span></a>
-    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">Menu</button>
-    <div class="nav-links" id="navlinks">
-      <a href="#about">About</a>
-      <a href="#experience">Experience</a>
-      <a href="#publications">Publications</a>
-      <a href="#editorial">Editorial</a>
-      <a href="#honors">Honors</a>
-      <a href="#contact">Contact</a>
+    <button class="nav-toggle" aria-label="Menu" onclick="document.getElementById('navlinks').classList.toggle('open')">Menu</button>
+    <div class="nav-right">
+      <div class="nav-links" id="navlinks">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#publications">Publications</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="nav-social">
+        <!-- Edit these hrefs with your real profiles -->
+        <a href="#" title="Google Scholar" aria-label="Google Scholar">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2v3.3l7 3.8 7-3.8v-3.3l-7 3.8-7-3.8z"/></svg>
+        </a>
+        <a href="#" title="LinkedIn" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H16.6v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9V9z"/></svg>
+        </a>
+        <a href="mailto:youremail@example.com" title="Email" aria-label="Email">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        </a>
+      </div>
     </div>
   </div>
 </nav>
 
 <!-- HERO -->
-<header class="hero wrap" id="top">
-  <div class="hero-grid">
+<header class="hero" id="top">
+  <div class="wrap hero-inner">
     <div>
-      <span class="eyebrow">HEC Approved Supervisor · Postdoc Researcher</span>
-      <h1>Dr.&nbsp;Umm-<em>e</em>-Laila</h1>
-      <p class="role">Computer engineer and researcher with <b>two decades</b> across teaching, research, and academic leadership — building <b>machine-learning</b>, <b>open-source</b>, and <b>biomedical computing</b> systems, and mentoring the next generation of engineers.</p>
+      <div class="status-row">
+        <span class="meta-label">Computer Scientist / 2026</span>
+        <span class="pill"><span class="dot"></span> Open to collaboration</span>
+      </div>
+      <h1>Dr. Umm-e-Laila<span class="accent">research into impact.</span></h1>
+      <p class="hero-intro">Associate Professor, HEC Approved Supervisor, and Postdoc Researcher — two decades building machine-learning, open-source, and biomedical computing systems, and mentoring the engineers who come next.</p>
       <div class="hero-cta">
-        <a class="btn btn-primary" href="#publications">Browse research &rarr;</a>
-        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+        <a class="btn btn-primary" href="CV_UmmeLaila.pdf" target="_blank" rel="noopener">&darr; Download CV</a>
+        <span class="scroll-hint"><span class="ln"></span> Scroll to explore</span>
       </div>
     </div>
-    <div class="portrait-frame">
-      <span class="ring two"></span>
-      <span class="ring"></span>
-      <img class="portrait" src="assets/profile.jpg" alt="Portrait of Dr. Umm-e-Laila" />
-      <span class="badge">Est. career · 2002</span>
+    <div class="hero-photo">
+      <span class="blob"></span>
+      <img src="assets/profile.jpg" alt="Portrait of Dr. Umm-e-Laila" />
+      <div class="photo-tag"><div class="n">20+ years</div><div class="l">Research &amp; teaching</div></div>
     </div>
   </div>
 </header>
 
-<!-- STATS -->
-<section class="stats" style="padding:0">
-  <div class="wrap stats-inner">
-    <div class="stat"><div class="num"><b>20</b>+</div><div class="lbl">Years in academia</div></div>
-    <div class="stat"><div class="num"><b>56</b></div><div class="lbl">Research papers</div></div>
-    <div class="stat"><div class="num"><b>7</b></div><div class="lbl">Guest-edited issues</div></div>
-    <div class="stat"><div class="num"><b>4</b></div><div class="lbl">Books authored</div></div>
-    <div class="stat"><div class="num"><b>&rsquo;26</b></div><div class="lbl">Future Leader Award</div></div>
-  </div>
-</section>
-
 <!-- ABOUT -->
-<section id="about" class="wrap reveal">
-  <span class="eyebrow">Profile</span>
-  <h2 class="section-title">A scholar of software, systems &amp; intelligence.</h2>
-  <div class="about-grid">
-    <div class="about-body">
-      <p>Dr. Umm-e-Laila is an Associate Professor and Program Head of Software Engineering at the Institute of Business Management (IoBM), Karachi, and a Postdoc Researcher at Multimedia University, Cyberjaya, Malaysia.</p>
-      <p>Her doctoral and postdoctoral work centres on a universal framework for open-source software adoption in mission-critical IT infrastructure, extended with machine-learning-integrated multicriteria analysis for asset prioritisation. Alongside this, she publishes actively across deep learning for medical imaging, IoT-enabled health systems, visible-light communication, and data mining in engineering education.</p>
-      <p>She is an HEC Approved Supervisor, journal editor, and guest editor for leading Springer, Elsevier, and Wiley special issues — and a recognised voice for women's inclusion in technology.</p>
-      <div class="chips">
-        <span class="chip">Machine Learning &amp; AI</span>
-        <span class="chip">Open-Source Software Adoption</span>
-        <span class="chip">Deep Learning · Medical Imaging</span>
-        <span class="chip">IoT &amp; Smart Health</span>
-        <span class="chip">Visible Light Communication</span>
-        <span class="chip">Data Mining in Education</span>
-        <span class="chip">Generative AI in Higher Education</span>
+<section id="about" class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Who I Am</span>
+    <h2 class="title">About</h2>
+    <div class="about-grid">
+      <div class="about-body">
+        <p>I'm a computer engineer and researcher based in Karachi, currently Program Head of Software Engineering at the Institute of Business Management and a Postdoc Researcher at Multimedia University, Malaysia.</p>
+        <p>My doctoral and postdoctoral work builds a universal framework for open-source software adoption in mission-critical IT infrastructure, extended with machine-learning-integrated multicriteria analysis. Alongside it I publish across deep learning for medical imaging, IoT-enabled health systems, visible-light communication, and data mining in engineering education.</p>
+        <p>I'm an HEC Approved Supervisor, a journal editor, and a guest editor for Springer, Elsevier, and Wiley special issues — and an advocate for women's inclusion in technology.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="num">20+</div><div class="lbl">Years in academia</div></div>
+        <div class="stat"><div class="num">56</div><div class="lbl">Research papers</div></div>
+        <div class="stat"><div class="num">7</div><div class="lbl">Guest-edited issues</div></div>
+        <div class="stat"><div class="num">4</div><div class="lbl">Books authored</div></div>
       </div>
     </div>
-    <ul class="highlights">
-      <li><span class="mk">01</span><span>Authored &amp; co-authored 56 peer-reviewed research publications across international and national venues.</span></li>
-      <li><span class="mk">02</span><span>Guest Editor for 7 special issues, including <em>Computers in Human Behavior</em> (IF 9.9).</span></li>
-      <li><span class="mk">03</span><span>Won multiple national &amp; international research funding grants and awards.</span></li>
-      <li><span class="mk">04</span><span>Member of PEC, IEP (Fellow), SAGE, AMUOBA, and multiple boards of faculty &amp; studies.</span></li>
-      <li><span class="mk">05</span><span>Editor of the Pakistan Journal of Engineering, Technology &amp; Sciences (HEC Y).</span></li>
-      <li><span class="mk">06</span><span>Delivered keynotes and chaired conference sessions across national &amp; international forums.</span></li>
-    </ul>
   </div>
 </section>
 
 <!-- EXPERIENCE -->
-<section id="experience" class="wrap reveal">
-  <span class="eyebrow">Trajectory</span>
-  <h2 class="section-title">Twenty years, one throughline.</h2>
-  <p class="lede">From software engineer to program head — a steady climb through teaching, research leadership, and accreditation, anchored in computer engineering.</p>
-  <div class="timeline">
-    <div class="tl-item now">
-      <div class="tl-when">Sept 2023 — Present</div>
-      <div class="tl-role">Associate Professor &amp; Program Head, Software Engineering</div>
-      <div class="tl-org">Institute of Business Management (IoBM), Karachi</div>
-      <div class="tl-note">NCEAC lead for the Software Engineering program; editor of PJETS; ERASMUS (CBHE) focal person; supervisor of BS &amp; MS students; startup concept evaluator at the IoBM Incubation Center.</div>
+<section id="experience" class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Where I've Worked</span>
+    <h2 class="title">Experience</h2>
+    <div class="exp-list">
+      <div class="exp">
+        <div class="when">Sept 2023 – Present<span class="org">Institute of Business Management</span></div>
+        <div>
+          <div class="role">Associate Professor &amp; Program Head, Software Engineering<span class="type">Full-time</span></div>
+          <ul>
+            <li>NCEAC lead for the Software Engineering program; coordinator and internal auditor for accreditation visits.</li>
+            <li>Editor of PJETS (HEC Y); supervisor of BS &amp; MS students; ERASMUS (CBHE) focal person for funding applications.</li>
+            <li>Startup concept evaluator at the IoBM Incubation Center; member of Board of Faculty and Board of Studies.</li>
+          </ul>
+          <div class="tags"><span class="tag">Accreditation</span><span class="tag">Editorial</span><span class="tag">Supervision</span><span class="tag">Grants</span></div>
+        </div>
+      </div>
+      <div class="exp">
+        <div class="when">May 2008 – Sept 2023<span class="org">Sir Syed University of Eng. &amp; Tech.</span></div>
+        <div>
+          <div class="role">Assistant Professor, Computer Engineering<span class="type">Full-time</span></div>
+          <ul>
+            <li>Head of the Artificial Intelligence research cluster; supervised PhD work on deep-learning breast-cancer risk prediction.</li>
+            <li>Postgraduate coordinator; coordinator for IIP, Self-IPE, and SAR committees; A.T./P.T. member for MS/PhD programs.</li>
+            <li>Reviewed and designed research projects and publications; supervised BS final-year projects.</li>
+          </ul>
+          <div class="tags"><span class="tag">Machine Learning</span><span class="tag">Research Lead</span><span class="tag">Curriculum</span><span class="tag">Mentorship</span></div>
+        </div>
+      </div>
+      <div class="exp">
+        <div class="when">Mar 2004 – May 2008<span class="org">Sir Syed University of Eng. &amp; Tech.</span></div>
+        <div>
+          <div class="role">Lecturer &amp; Demonstrator, Computer Engineering<span class="type">Full-time</span></div>
+          <ul>
+            <li>Course development and delivery across core computer engineering subjects; laboratory supervision.</li>
+            <li>Undergraduate and postgraduate project mentoring; departmental and faculty seminar contributions.</li>
+          </ul>
+          <div class="tags"><span class="tag">Teaching</span><span class="tag">Labs</span><span class="tag">C++ / Java</span></div>
+        </div>
+      </div>
+      <div class="exp">
+        <div class="when">Jul 2002 – Dec 2002<span class="org">SMS Security</span></div>
+        <div>
+          <div class="role">Software Engineer<span class="type">Industry</span></div>
+          <ul>
+            <li>Built car tracking &amp; monitoring software in Visual C++.</li>
+            <li>Developed an inventory and attendance system on .NET.</li>
+          </ul>
+          <div class="tags"><span class="tag">Visual C++</span><span class="tag">.NET</span><span class="tag">Systems</span></div>
+        </div>
+      </div>
     </div>
-    <div class="tl-item">
-      <div class="tl-when">May 2008 — Sept 2023</div>
-      <div class="tl-role">Assistant Professor, Computer Engineering</div>
-      <div class="tl-org">Sir Syed University of Engineering &amp; Technology</div>
-      <div class="tl-note">Head of the AI research cluster; PhD supervision in deep-learning breast-cancer risk prediction; postgraduate coordinator; coordinator for IIP, Self-IPE, and SAR committees.</div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-when">Mar 2004 — May 2008</div>
-      <div class="tl-role">Lecturer, Computer Engineering</div>
-      <div class="tl-org">Sir Syed University of Engineering &amp; Technology</div>
-      <div class="tl-note">Course development and delivery, laboratory supervision, and undergraduate project mentoring.</div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-when">Jan 2003 — Mar 2004</div>
-      <div class="tl-role">Demonstrator, Computer Engineering</div>
-      <div class="tl-org">Sir Syed University of Engineering &amp; Technology</div>
-    </div>
-    <div class="tl-item">
-      <div class="tl-when">Jul 2002 — Dec 2002</div>
-      <div class="tl-role">Software Engineer</div>
-      <div class="tl-org">SMS Security</div>
-      <div class="tl-note">Car tracking &amp; monitoring software in Visual C++; inventory and attendance system on .NET.</div>
+    <p class="lede" style="margin-top:2.4rem">Also served as <strong style="color:var(--ink)">adjunct &amp; visiting faculty</strong> at NED UET, NUST, Bahria University, Iqra University, Indus University, and the Aligarh Institute of Technology.</p>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Background</span>
+    <h2 class="title">Education</h2>
+    <div class="edu-list">
+      <div class="edu">
+        <div class="yr">2025 – Present</div>
+        <div>
+          <div class="inst">Multimedia University, Cyberjaya</div>
+          <div class="deg">Postdoc Researcher — Malaysia</div>
+          <div class="th">“Enhancing OSS Adoption Decisions in Mission-Critical IT Infrastructure with ML-Integrated AHP Multicriteria Analysis for Asset Prioritization”</div>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="yr">2016 – 2021</div>
+        <div>
+          <div class="inst">NED University of Eng. &amp; Technology</div>
+          <div class="deg">Ph.D. Computer Science &amp; Information Technology — Karachi</div>
+          <div class="th">Thesis: “Universal Framework for Open-Source Software (OSS) Adoption”</div>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="yr">2004 – 2007</div>
+        <div>
+          <div class="inst">Sir Syed University of Eng. &amp; Technology</div>
+          <div class="deg">M.E. Computer Engineering (Software Engineering, thesis-based)</div>
+          <div class="th">Thesis: “Adoption of OSS in Pakistan”</div>
+        </div>
+      </div>
+      <div class="edu">
+        <div class="yr">1998 – 2002</div>
+        <div>
+          <div class="inst">Sir Syed University of Eng. &amp; Technology</div>
+          <div class="deg">B.Sc. Computer Engineering — Karachi</div>
+        </div>
+      </div>
     </div>
   </div>
-  <p class="lede" style="margin-top:2.2rem">Also served as <strong style="color:var(--fg)">adjunct &amp; visiting faculty</strong> at NED UET, NUST, Bahria University, Iqra University, Indus University, and the Aligarh Institute of Technology — teaching compiler design, software engineering, databases, and business analytics.</p>
+</section>
+
+<!-- FOCUS -->
+<section id="focus" class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Focus Areas</span>
+    <h2 class="title">Research &amp; expertise</h2>
+    <p class="lede">The problems I keep returning to — and the tools I use to work through them.</p>
+    <div class="focus-grid">
+      <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Machine Learning &amp; AI</h3><p>Ensemble methods, deep learning, and predictive analytics for real-world decision problems.</p></div>
+      <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div><h3>Open-Source Software Adoption</h3><p>Frameworks and maturity models for OSS in mission-critical IT infrastructure.</p></div>
+      <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div><h3>Biomedical Imaging</h3><p>CNN architectures for brain-tumor and cancer detection from radiology images.</p></div>
+      <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9zM2 9h2M2 15h2M20 9h2M20 15h2M9 2v2M15 2v2M9 20v2M15 20v2"/></svg></div><h3>IoT &amp; Smart Health</h3><p>Connected patient rooms, CAN-based critical care, and sensor-driven monitoring.</p></div>
+      <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18M3 12h18"/></svg></div><h3>Visible Light Communication</h3><p>MIMO/MISO capacity optimization and inter-cell interference mitigation.</p></div>
+      <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 10h6M8 14h8"/></svg></div><h3>Generative AI in Education</h3><p>Cross-cultural knowledge exchange and innovative teaching methodologies.</p></div>
+    </div>
+    <div class="tags" style="margin-top:2rem">
+      <span class="tag">Python</span><span class="tag">Java · Swing · JSP</span><span class="tag">C++</span><span class="tag">.NET</span>
+      <span class="tag">Deep Learning</span><span class="tag">CNNs</span><span class="tag">PLS-SEM</span><span class="tag">AHP</span><span class="tag">Data Mining</span>
+    </div>
+  </div>
 </section>
 
 <!-- PUBLICATIONS -->
-<section id="publications" class="wrap reveal">
-  <div class="pub-head">
-    <div>
-      <span class="eyebrow">The Record</span>
-      <h2 class="section-title">Publications &amp; books.</h2>
-    </div>
-  </div>
-  <div class="pub-controls">
-    <div class="filters" id="filters">
-      <button class="filter active" data-f="all">All <span class="c" data-c="all"></span></button>
-      <button class="filter" data-f="journal-intl">Intl. Journals <span class="c" data-c="journal-intl"></span></button>
-      <button class="filter" data-f="journal-local">National Journals <span class="c" data-c="journal-local"></span></button>
-      <button class="filter" data-f="conference">Conferences <span class="c" data-c="conference"></span></button>
-      <button class="filter" data-f="book">Books &amp; Chapters <span class="c" data-c="book"></span></button>
-    </div>
-    <div class="search-row">
-      <label class="search">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
-        <input type="text" id="pubSearch" placeholder="Search by title, venue, or keyword…" aria-label="Search publications" />
-      </label>
-      <span class="count-tag">Showing <b id="showCount">0</b> of <span id="totalCount">0</span></span>
-    </div>
-  </div>
-  <div class="pub-list" id="pubList"></div>
-</section>
-
-<!-- EDITORIAL -->
-<section id="editorial" class="wrap reveal">
-  <span class="eyebrow">Editorial Service</span>
-  <h2 class="section-title">Guest-edited special issues.</h2>
-  <p class="lede">Curating and shepherding themed collections for leading indexed journals.</p>
-  <div class="cards">
-    <div class="card"><div class="k"><span>Computers in Human Behavior</span><span class="if">IF 9.9 · W</span></div><div class="t">Recent Trends &amp; Future Advances in Personalized / Adaptive Ubiquitous Learning</div><div class="s">Elsevier / ScienceDirect · 2024</div></div>
-    <div class="card"><div class="k"><span>Cognition, Technology &amp; Work</span><span class="if">IF 2.8 · W</span></div><div class="t">Human-Machine Collaboration and Employee Productivity</div><div class="s">Springer · 2023–2024</div></div>
-    <div class="card"><div class="k"><span>Mobile Networks &amp; Applications</span><span class="if">IF 2.3 · W</span></div><div class="t">Ubiquitous Computing Entity-aware Data Management on Mobile Devices</div><div class="s">Springer · 2023–2024</div></div>
-    <div class="card"><div class="k"><span>Intl. J. of Data Science &amp; Analytics</span><span class="if">IF 2.4 · X</span></div><div class="t">Innovative Hardware and Architectures for Ubiquitous Data Science</div><div class="s">Springer · 2023–2024</div></div>
-    <div class="card"><div class="k"><span>Microwave &amp; Optical Tech. Letters</span><span class="if">IF 1.3 · W</span></div><div class="t">New Frontiers in Flexible &amp; Reconfigurable Fiber Optic Networks</div><div class="s">Wiley-Blackwell</div></div>
-    <div class="card"><div class="k"><span>Computing and Informatics</span><span class="if">IF 0.7 · W</span></div><div class="t">Crowdsourcing &amp; Swarm Intelligence of AI Techniques in Software Testing</div><div class="s">Slovak Academy of Sciences · 2024–2025</div></div>
-    <div class="card"><div class="k"><span>EAI Transactions on Smart Cities</span><span class="if">EAI</span></div><div class="t">Impact of Social Sensing in Smart Cities</div><div class="s">European Alliance for Innovation · 2024–2025</div></div>
-    <div class="card"><div class="k"><span>Reviewer &amp; PC Member</span><span class="if">10+ venues</span></div><div class="t">INMIC, ICONICS, GCWOC, BioData Mining, IMTIC, AJET &amp; more</div><div class="s">Manuscript peer review for international journals &amp; conferences</div></div>
-  </div>
-</section>
-
-<!-- HONORS -->
-<section id="honors" class="wrap reveal">
-  <span class="eyebrow">Recognition</span>
-  <h2 class="section-title">Awards &amp; honors.</h2>
-  <div class="honors">
-    <div class="honor"><div class="yr">2026</div><div class="d"><b>Future Leader Award</b> — Torchbearers of Knowledge category, ITCN Asia &amp; Global CISO Forum.</div></div>
-    <div class="honor"><div class="yr">2026</div><div class="d"><b>IoBM Recognition Award</b> for co-authoring a book publication.</div></div>
-    <div class="honor"><div class="yr">2025</div><div class="d"><b>NRPU Reviewer</b> — National Research Programme for Universities.</div></div>
-    <div class="honor"><div class="yr">2024–25</div><div class="d"><b>Editor</b>, Pakistan Journal of Engineering, Technology &amp; Sciences (HEC Y). Technical committee member, <i>Societal Transformation: AI &amp; Big Data</i> (Iqra University).</div></div>
-    <div class="honor"><div class="yr">2024</div><div class="d"><b>Keynote Speaker</b> — “Empowering Women: How Technology Enables Women's Inclusion,” IEP, International Women's Day.</div></div>
-    <div class="honor"><div class="yr">2023–25</div><div class="d"><b>Board of Faculty member</b>, FMIST, Begum Nusrat Bhutto Women's University Sukkur · <b>Elected Local Council Member</b>, IEP Electrical &amp; Allied, Karachi.</div></div>
-    <div class="honor"><div class="yr">Ongoing</div><div class="d">Session chair and jury member across national &amp; international conferences (IEEC, IMTIC, MACS, ICETBEST, Iqra FYP Showcase).</div></div>
-  </div>
-</section>
-
-<!-- CREDENTIALS + CONTACT -->
-<section id="contact" class="wrap reveal">
-  <span class="eyebrow">Credentials &amp; Contact</span>
-  <h2 class="section-title">Certifications, memberships &amp; references.</h2>
-  <div class="creds-grid">
-    <div>
-      <ul class="cred-list">
-        <li><span class="name">Registered Engineer — PEC</span><span class="id">Comp/2524</span></li>
-        <li><span class="name">Fellow Member — IEP</span><span class="id">F-2040/KAR-177</span></li>
-        <li><span class="name">Life Member — AMUOBA</span><span class="id">L-1346</span></li>
-        <li><span class="name">Member — SAGE</span><span class="id">Sindh Assoc. of Graduate Engineers</span></li>
-        <li><span class="name">Sun Certified Java Programmer</span><span class="id">SCJP</span></li>
-        <li><span class="name">Sun Certified Web Component Developer</span><span class="id">SCWCD</span></li>
-        <li><span class="name">Microsoft Certified Professional</span><span class="id">MCP</span></li>
-      </ul>
-      <p class="lede" style="margin-top:1.8rem"><strong style="color:var(--fg)">Technical expertise:</strong> Java (OOP, Swing, Servlets, JSP), Python, C++, .NET.</p>
-    </div>
-    <div>
-      <div class="ref-card">
-        <div class="rn">Dr. Faheem Khan</div>
-        <div class="ra">Dept. of Computer Engineering, Gachon University, South Korea</div>
-        <a class="re" href="mailto:faheem@gachon.ac.kr">faheem@gachon.ac.kr</a>
+<section id="publications" class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Selected Work</span>
+    <h2 class="title">Publications &amp; books</h2>
+    <p class="lede">A searchable index of 56 peer-reviewed papers plus authored and edited books.</p>
+    <div class="pub-controls">
+      <div class="filters" id="filters">
+        <button class="filter active" data-f="all">All <span class="c" data-c="all"></span></button>
+        <button class="filter" data-f="journal-intl">Intl. Journals <span class="c" data-c="journal-intl"></span></button>
+        <button class="filter" data-f="journal-local">National Journals <span class="c" data-c="journal-local"></span></button>
+        <button class="filter" data-f="conference">Conferences <span class="c" data-c="conference"></span></button>
+        <button class="filter" data-f="book">Books &amp; Chapters <span class="c" data-c="book"></span></button>
       </div>
-      <div class="ref-card">
-        <div class="rn">Prof. Dr. Najeed Ahmed Khan</div>
-        <div class="ra">Dept. of Computer Science &amp; IT, NED University of Engineering &amp; Technology</div>
-        <a class="re" href="mailto:najeed@neduet.edu.pk">najeed@neduet.edu.pk</a>
+      <div class="search-row">
+        <label class="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="text" id="pubSearch" placeholder="Search by title, venue, or keyword…" aria-label="Search publications" />
+        </label>
+        <span class="count-tag">Showing <b id="showCount">0</b> of <span id="totalCount">0</span></span>
       </div>
-      <p class="lede" style="margin-top:1.4rem;font-size:.9rem">Add your own email, LinkedIn, or Google Scholar link here — edit the reference cards in <code style="font-family:var(--font-mono);color:var(--verd)">index.html</code>.</p>
+    </div>
+    <div class="pub-list" id="pubList"></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Get in Touch</span>
+    <h2 class="title">Let's collaborate.</h2>
+    <div class="contact-grid">
+      <div class="contact-lead">
+        <p>Have a research idea, a supervision request, or a special-issue proposal? Send a note and I'll get back to you.</p>
+        <div class="contact-direct">
+          <a class="cd" href="mailto:youremail@example.com">
+            <span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+            <span><span class="ck">Email</span><br><span class="cv">youremail@example.com</span></span>
+          </a>
+          <a class="cd" href="#" >
+            <span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2v3.3l7 3.8 7-3.8v-3.3l-7 3.8-7-3.8z"/></svg></span>
+            <span><span class="ck">Google Scholar</span><br><span class="cv">Add your profile link</span></span>
+          </a>
+          <a class="cd" href="#">
+            <span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H16.6v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9V9z"/></svg></span>
+            <span><span class="ck">LinkedIn</span><br><span class="cv">Add your profile link</span></span>
+          </a>
+        </div>
+      </div>
+      <form id="contactForm">
+        <div class="field"><label for="cf-name">Name</label><input id="cf-name" type="text" placeholder="Your name" required></div>
+        <div class="field"><label for="cf-email">Email</label><input id="cf-email" type="email" placeholder="you@email.com" required></div>
+        <div class="field"><label for="cf-msg">Message</label><textarea id="cf-msg" rows="5" placeholder="How can I help?" required></textarea></div>
+        <button type="submit" class="btn btn-primary">Send message</button>
+      </form>
     </div>
   </div>
 </section>
@@ -502,14 +489,12 @@
 <footer>
   <div class="wrap foot-inner">
     <div class="fb">Dr. Umm-e-<span>Laila</span></div>
-    <div class="fmeta">Computer Scientist · Researcher · Educator — Karachi, PK</div>
+    <div class="fm">© 2026 · Computer Scientist · Researcher · Educator</div>
   </div>
 </footer>
 
 <script>
-/* ---------- Publication data ---------- */
 const PUBS = [
-  // International Journals
   {t:"Editorial: Innovative Hardware and Architectures for Ubiquitous Data Science",v:"Intl. Journal of Data Science and Analytics",y:2025,type:"journal-intl",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 3.4"}]},
   {t:"Advancing Early Diagnosis: Breast Cancer Cell Segmentation with Deep Learning and Transfer Learning",v:"Computing and Informatics",y:2025,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 0.7"}]},
   {t:"Prediction of Coronavirus Inhibitors in Drug Discovery through Deep Learning",v:"IECE Transactions on Advanced Computing and Systems",y:2025,type:"journal-intl",tags:[]},
@@ -529,8 +514,6 @@ const PUBS = [
   {t:"Optimization of Power to Achieve Intended Capacity in Inter-cell Interference of VLC Networks",v:"Indian Journal of Science and Technology",y:2019,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}]},
   {t:"Comparison of Open Source Maturity Models",v:"Procedia Computer Science",y:2017,type:"journal-intl",tags:[]},
   {t:"A Framework for the Interconnection of CAN-based Critical Care Units",v:"Intl. Journal of Advanced Information Technology (IJAIT)",y:2012,type:"journal-intl",tags:[]},
-
-  // National Journals
   {t:"Smart AI Bus Travel Planner: Crowd Prediction & Comfort-Aware Recommendation for Public Transport",v:"Intl. Journal of Computing and Related Technologies",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
   {t:"Energy Optimization through IoT-Enabled Monitoring and Control Mechanisms",v:"ILMA Journal of Technology & Software Management",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
   {t:"AI in Computer Vision for Identification of Fabric Faults in Textile Production",v:"Sir Syed University Research Journal of Engineering & Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
@@ -553,8 +536,6 @@ const PUBS = [
   {t:"Innovative Application for Monitoring Child Behavior Using Play Therapy",v:"University of Sindh Journal of Information and Communication Technology",y:2022,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
   {t:"Short Circuit Analysis of EHT Network and Solutions for De-rated Equipment",v:"New Horizons, IEEEP",y:2019,type:"journal-local",tags:[]},
   {t:"Verification of Occurrence of Arabic Word",v:"Journal of Information & Communication Technology (Biztek)",y:2008,type:"journal-local",tags:[]},
-
-  // Conferences
   {t:"A Comparative Study of ML Models for Early Detection of Acute Lymphoblastic Leukemia (ALL)",v:"GCWOC, University of Malaga, Spain",y:2024,type:"conference",tags:[]},
   {t:"Smart Care: Effective Online Medical System",v:"4th Intl. Conf. on Engineering & Applied Natural Sciences, Konya, Turkey",y:2023,type:"conference",tags:[]},
   {t:"Real-Time Door Security System with Three-Point Authentication",v:"RTCSE 2020, University of Hawaii, USA",y:2020,type:"conference",tags:[]},
@@ -570,8 +551,6 @@ const PUBS = [
   {t:"Framework for Open Source Software Adoption in Pakistan",v:"CISSE 09, Bridgeport, USA",y:2009,type:"conference",tags:[]},
   {t:"Trends of Open Source Software Adoption in Pakistan",v:"Intl. Conf. on Media and Social Change, University of Karachi",y:2008,type:"conference",tags:[]},
   {t:"Mathematical Model of Open Source Software Adoption in Pakistan",v:"ICOSST 2007, Lahore, Pakistan",y:2007,type:"conference",tags:[]},
-
-  // Books & Chapters
   {t:"Facilitating Global Collaboration and Knowledge Sharing in Higher Education With Generative AI",v:"IGI Global — Edited Book",y:2024,type:"book",tags:[{k:"hec",v:"Editor"}]},
   {t:"The Impact and Integration of AI: From Research to Realization",v:"IGI Global — Edited Book",y:2024,type:"book",tags:[{k:"hec",v:"Editor"}]},
   {t:"The Foundations and Future of AI: Methods, Models, and Machine Intelligence",v:"Ongoing Book Project",y:2025,type:"book",tags:[{k:"if",v:"In progress"}]},
@@ -580,61 +559,48 @@ const PUBS = [
   {t:"Innovative Teaching Methodology in Higher Education with Generative AI — Engineering Education in Developing Countries",v:"Chapter — Facilitating Global Collaboration… (IGI Global)",y:2024,type:"book",tags:[{k:"hec",v:"Chapter"}]},
 ];
 
-const listEl = document.getElementById('pubList');
-const searchEl = document.getElementById('pubSearch');
-let currentFilter = 'all';
-
-// counts
-const counts = {all:PUBS.length};
+const listEl=document.getElementById('pubList');
+const searchEl=document.getElementById('pubSearch');
+let currentFilter='all';
+const counts={all:PUBS.length};
 PUBS.forEach(p=>counts[p.type]=(counts[p.type]||0)+1);
-document.querySelectorAll('.c').forEach(c=>{c.textContent=counts[c.dataset.c]||0});
-document.getElementById('totalCount').textContent = PUBS.length;
+document.querySelectorAll('.c').forEach(c=>c.textContent=counts[c.dataset.c]||0);
+document.getElementById('totalCount').textContent=PUBS.length;
 
 function render(){
-  const q = searchEl.value.trim().toLowerCase();
-  const items = PUBS
-    .filter(p=>currentFilter==='all'||p.type===currentFilter)
+  const q=searchEl.value.trim().toLowerCase();
+  const items=PUBS.filter(p=>currentFilter==='all'||p.type===currentFilter)
     .filter(p=>!q||(p.t+' '+p.v).toLowerCase().includes(q));
-  listEl.innerHTML = '';
-  if(!items.length){
-    listEl.innerHTML='<div class="empty">No publications match that search.</div>';
-    document.getElementById('showCount').textContent=0;
-    return;
-  }
+  listEl.innerHTML='';
+  if(!items.length){listEl.innerHTML='<div class="empty">No publications match that search.</div>';document.getElementById('showCount').textContent=0;return;}
   items.forEach((p,i)=>{
-    const el = document.createElement('div');
-    el.className='pub';
-    const tags = p.tags.map(t=>`<span class="ptag ${t.k}">${t.v}</span>`).join('');
-    el.innerHTML = `
-      <div class="idx">${String(i+1).padStart(2,'0')}</div>
-      <div class="body">
-        <div class="ttl">${p.t}</div>
-        <div class="meta"><span class="venue">${p.v}</span></div>
-      </div>
-      <div class="tags"><span class="ptag yr">${p.y}</span>${tags}</div>`;
+    const el=document.createElement('div');el.className='pub';
+    const tags=p.tags.map(t=>`<span class="ptag ${t.k}">${t.v}</span>`).join('');
+    el.innerHTML=`<div class="idx">${String(i+1).padStart(2,'0')}</div>
+      <div class="body"><div class="ttl">${p.t}</div><div class="meta"><span class="venue">${p.v}</span></div></div>
+      <div class="ptags"><span class="ptag yr">${p.y}</span>${tags}</div>`;
     listEl.appendChild(el);
   });
   document.getElementById('showCount').textContent=items.length;
 }
-
-document.querySelectorAll('.filter').forEach(btn=>{
-  btn.addEventListener('click',()=>{
-    document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
-    btn.classList.add('active');
-    currentFilter = btn.dataset.f;
-    render();
-  });
-});
+document.querySelectorAll('.filter').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');currentFilter=btn.dataset.f;render();
+}));
 searchEl.addEventListener('input',render);
 render();
 
-// close mobile menu on click
 document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
 
-// reveal on scroll
-const io = new IntersectionObserver((entries)=>{
-  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
-},{threshold:.12});
+document.getElementById('contactForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const n=encodeURIComponent(document.getElementById('cf-name').value);
+  const m=encodeURIComponent(document.getElementById('cf-msg').value+'\n\n— '+document.getElementById('cf-name').value);
+  // Edit the address below to your own email
+  window.location.href=`mailto:youremail@example.com?subject=Portfolio message from ${n}&body=${m}`;
+});
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 </script>
 </body>

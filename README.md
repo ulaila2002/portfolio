@@ -1,52 +1,22 @@
-# Dr. Umm-e-Laila — Portfolio
+# Dr. Umm-e-Laila — Portfolio (white + purple)
 
-A single-page academic portfolio: hero, career timeline, a filterable/searchable publications index (56 papers + 6 books/chapters), editorial service, awards, credentials, and references.
-
-Static site — no build step, no dependencies. Just HTML/CSS/JS.
+A modern single-page portfolio: hero with CV download, about + stats, experience, education, research focus areas, a searchable publications index (56 papers + books), and a contact form. Static — no build step.
 
 ```
 portfolio/
-├── index.html        ← the whole site
-├── assets/
-│   └── profile.jpg   ← portrait
+├── index.html          ← the whole site
+├── CV_UmmeLaila.pdf     ← linked by the "Download CV" button
+├── assets/profile.jpg   ← portrait
 └── README.md
 ```
 
 ## Deploy to Vercel
+- **Drag & drop:** go to https://vercel.com/new and drop this folder. Click Deploy.
+- **GitHub:** push the folder to a repo, then Vercel → Add New → Project → Import. Framework preset: Other. Deploy.
+- **CLI:** `npm i -g vercel && vercel && vercel --prod`
 
-**Option A — drag & drop (fastest)**
-1. Go to https://vercel.com/new
-2. Drag the `portfolio` folder onto the page (or zip it and upload).
-3. Vercel auto-detects it as a static site. Click **Deploy**. Done.
-
-**Option B — GitHub + Vercel (recommended for a real domain)**
-1. Create a new GitHub repo and push these files:
-   ```bash
-   cd portfolio
-   git init && git add . && git commit -m "portfolio"
-   git branch -M main
-   git remote add origin https://github.com/<you>/<repo>.git
-   git push -u origin main
-   ```
-2. On Vercel: **Add New → Project → Import** your repo.
-3. Framework Preset: **Other**. Leave build & output settings empty. Click **Deploy**.
-
-**Option C — Vercel CLI**
-```bash
-npm i -g vercel
-cd portfolio
-vercel        # follow prompts; accept defaults
-vercel --prod # promote to production
-```
-
-## Editing
-
-- **Contact / socials:** edit the reference cards near the bottom of `index.html` (search for `id="contact"`). Add your email, LinkedIn, or Google Scholar link.
-- **Add a publication:** find the `PUBS` array in the `<script>` at the bottom and add an object. Filter counts, search, and totals update automatically:
-  ```js
-  {t:"Title", v:"Venue name", y:2026, type:"journal-intl",
-   tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 2.0"}]}
-  ```
-  `type` is one of: `journal-intl`, `journal-local`, `conference`, `book`.
-- **Colors / fonts:** all design tokens live in the `:root` block at the top of the `<style>`.
-- **Replace the photo:** drop a new square image at `assets/profile.jpg`.
+## Before you publish — edit these placeholders in index.html
+1. **Email:** replace every `youremail@example.com` (nav icon, contact card, and the contact form's `mailto:` at the bottom of the script).
+2. **Google Scholar / LinkedIn:** set the real URLs in the nav `.nav-social` links and in the two `.cd` contact cards (currently `href="#"`).
+3. **Add a publication:** append to the `PUBS` array in the `<script>`. `type` is one of `journal-intl`, `journal-local`, `conference`, `book`. Counts/search update automatically.
+4. **Colors:** all purple/neutral tokens live in the `:root` block at the top of `<style>`.
