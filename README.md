@@ -21,6 +21,15 @@ portfolio/
 - Google Scholar (verified profile) · ResearchGate: Umme-Laila-2 · ORCID: 0000-0001-9975-4483
 - LinkedIn currently points to a name search — paste your exact profile URL in the matching `<a class="cd">` card if you have it.
 
+## Make the message form deliver to ulaila2002@gmail.com (1 minute)
+The contact form is wired to **Web3Forms** (free, no server needed). To turn it on:
+1. Go to https://web3forms.com and enter **ulaila2002@gmail.com**.
+2. They email you an **Access Key** — copy it.
+3. In `index.html`, find `const WEB3FORMS_KEY = "YOUR_ACCESS_KEY_HERE";` and paste your key between the quotes.
+4. Redeploy. Submissions now arrive in the Gmail inbox; the sender's address is set as reply-to so you can reply directly.
+
+Until a key is added, the form safely falls back to opening the visitor's email app addressed to ulaila2002@gmail.com. A spam honeypot and inline success/error messages are already built in.
+
 ## Deploy to Vercel
 - **Drag & drop:** https://vercel.com/new → drop this folder → Deploy.
 - **GitHub:** push to a repo → Vercel → Add New → Project → Import → preset "Other" → Deploy.
