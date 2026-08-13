@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Dr. Umm-e-Laila — Computer Scientist & Researcher</title>
+<meta name="description" content="Dr. Umm-e-Laila — Associate Professor, HEC Approved Supervisor, and Postdoc Researcher. 20+ years in computer engineering, AI/ML, and open-source software research with 50+ peer-reviewed publications." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Instrument+Sans:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --ink:#141d29;
+    --ink-2:#0e1620;
+    --panel:#1a2533;
+    --panel-2:#202d3d;
+    --line:rgba(198,210,224,.12);
+    --line-strong:rgba(198,210,224,.22);
+    --paper:#ece7db;
+    --fg:#cdd6e0;
+    --muted:#8592a3;
+    --brass:#c9a24b;
+    --brass-dim:#a5823a;
+    --verd:#57b4a8;
+    --verd-dim:#3c8b81;
+    --maxw:1180px;
+    --font-display:"Fraunces",Georgia,serif;
+    --font-body:"Instrument Sans",system-ui,sans-serif;
+    --font-mono:"Space Mono",ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--ink);
+    color:var(--fg);
+    font-family:var(--font-body);
+    font-size:16px;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  a{color:inherit;text-decoration:none}
+  ::selection{background:var(--brass);color:var(--ink-2)}
+
+  /* ---------- utility ---------- */
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 28px}
+  .eyebrow{
+    font-family:var(--font-mono);
+    font-size:.72rem;
+    letter-spacing:.28em;
+    text-transform:uppercase;
+    color:var(--brass);
+    display:inline-flex;
+    align-items:center;
+    gap:.7em;
+  }
+  .eyebrow::before{content:"";width:26px;height:1px;background:var(--brass);opacity:.6}
+  h2.section-title{
+    font-family:var(--font-display);
+    font-weight:400;
+    font-size:clamp(2rem,4.4vw,3.2rem);
+    line-height:1.02;
+    color:var(--paper);
+    letter-spacing:-.015em;
+    margin:.5rem 0 0;
+  }
+  section{padding:clamp(70px,9vw,120px) 0;position:relative}
+  .lede{color:var(--muted);max-width:60ch;font-size:1.05rem;margin-top:1.1rem}
+
+  /* ---------- nav ---------- */
+  nav{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:blur(12px);
+    background:rgba(14,22,32,.72);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
+  .brand{font-family:var(--font-display);font-weight:600;font-size:1.12rem;color:var(--paper);letter-spacing:-.01em}
+  .brand span{color:var(--brass)}
+  .nav-links{display:flex;gap:26px;font-size:.86rem;font-weight:500}
+  .nav-links a{color:var(--muted);transition:color .2s;position:relative;padding:4px 0}
+  .nav-links a:hover{color:var(--paper)}
+  .nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;height:1px;width:0;background:var(--brass);transition:width .25s}
+  .nav-links a:hover::after{width:100%}
+  .nav-toggle{display:none;background:none;border:1px solid var(--line-strong);color:var(--paper);border-radius:8px;padding:8px 12px;font-family:var(--font-mono);font-size:.8rem;cursor:pointer}
+
+  /* ---------- hero ---------- */
+  .hero{padding-top:clamp(48px,7vw,86px);padding-bottom:clamp(40px,6vw,70px);position:relative}
+  .hero-grid{display:grid;grid-template-columns:1.55fr .95fr;gap:56px;align-items:center}
+  .hero h1{
+    font-family:var(--font-display);
+    font-weight:400;
+    font-size:clamp(3.1rem,8vw,6.2rem);
+    line-height:.92;
+    letter-spacing:-.03em;
+    color:var(--paper);
+    margin:1.1rem 0 0;
+  }
+  .hero h1 em{font-style:italic;color:var(--brass);font-weight:300}
+  .role{
+    margin-top:1.4rem;font-size:1.15rem;color:var(--fg);max-width:48ch;
+  }
+  .role b{color:var(--paper);font-weight:600}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:2rem}
+  .btn{
+    font-family:var(--font-body);font-weight:600;font-size:.92rem;
+    padding:13px 22px;border-radius:10px;cursor:pointer;transition:.2s;
+    display:inline-flex;align-items:center;gap:9px;border:1px solid transparent;
+  }
+  .btn-primary{background:var(--brass);color:var(--ink-2)}
+  .btn-primary:hover{background:var(--paper);transform:translateY(-2px)}
+  .btn-ghost{border-color:var(--line-strong);color:var(--paper)}
+  .btn-ghost:hover{border-color:var(--brass);color:var(--brass);transform:translateY(-2px)}
+
+  .portrait-frame{position:relative;justify-self:center}
+  .portrait-frame .ring{
+    position:absolute;inset:-14px;border:1px solid var(--brass);border-radius:50%;opacity:.5;
+  }
+  .portrait-frame .ring.two{inset:-26px;border-color:var(--verd);opacity:.25}
+  .portrait{
+    width:min(320px,72vw);aspect-ratio:1;border-radius:50%;object-fit:cover;
+    border:2px solid var(--line-strong);
+    filter:grayscale(.15) contrast(1.02);
+    box-shadow:0 30px 70px -30px rgba(0,0,0,.7);
+  }
+  .badge{
+    position:absolute;bottom:6px;left:50%;transform:translateX(-50%);
+    background:var(--ink-2);border:1px solid var(--brass);color:var(--brass);
+    font-family:var(--font-mono);font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;
+    padding:7px 14px;border-radius:40px;white-space:nowrap;
+  }
+
+  /* ---------- stat band ---------- */
+  .stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ink-2)}
+  .stats-inner{display:grid;grid-template-columns:repeat(5,1fr);gap:0}
+  .stat{padding:34px 24px;border-right:1px solid var(--line)}
+  .stat:last-child{border-right:none}
+  .stat .num{font-family:var(--font-display);font-size:clamp(2rem,4vw,2.9rem);color:var(--paper);font-weight:400;line-height:1}
+  .stat .num b{color:var(--brass);font-weight:400}
+  .stat .lbl{font-family:var(--font-mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+
+  /* ---------- about ---------- */
+  .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:3rem;align-items:start}
+  .about-body p{margin-bottom:1.1rem;color:var(--fg)}
+  .about-body p:first-child{font-size:1.18rem;color:var(--paper);line-height:1.5}
+  .highlights{list-style:none;display:grid;gap:2px}
+  .highlights li{
+    display:flex;gap:16px;padding:16px 0;border-top:1px solid var(--line);align-items:baseline;
+  }
+  .highlights li .mk{font-family:var(--font-mono);color:var(--verd);font-size:.8rem;flex-shrink:0;padding-top:2px}
+  .highlights li span{color:var(--fg);font-size:.98rem}
+
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:2.4rem}
+  .chip{
+    font-size:.82rem;font-weight:500;padding:8px 15px;border-radius:40px;
+    border:1px solid var(--line-strong);color:var(--fg);background:var(--panel);
+    transition:.2s;
+  }
+  .chip:hover{border-color:var(--verd);color:var(--verd)}
+
+  /* ---------- timeline ---------- */
+  .timeline{margin-top:3rem;border-left:1px solid var(--line-strong);padding-left:0}
+  .tl-item{position:relative;padding:0 0 40px 40px}
+  .tl-item::before{
+    content:"";position:absolute;left:-6px;top:6px;width:11px;height:11px;border-radius:50%;
+    background:var(--ink);border:2px solid var(--brass);
+  }
+  .tl-item.now::before{background:var(--brass);box-shadow:0 0 0 5px rgba(201,162,75,.15)}
+  .tl-when{font-family:var(--font-mono);font-size:.76rem;letter-spacing:.08em;color:var(--muted);text-transform:uppercase}
+  .tl-role{font-family:var(--font-display);font-size:1.4rem;color:var(--paper);font-weight:500;margin:5px 0 3px;line-height:1.15}
+  .tl-org{color:var(--verd);font-weight:500;font-size:.98rem}
+  .tl-note{color:var(--muted);font-size:.92rem;margin-top:8px;max-width:60ch}
+
+  /* ---------- publications ---------- */
+  .pub-head{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:24px}
+  .pub-controls{display:flex;flex-direction:column;gap:16px;margin-top:2.6rem}
+  .filters{display:flex;flex-wrap:wrap;gap:8px}
+  .filter{
+    font-family:var(--font-mono);font-size:.76rem;letter-spacing:.04em;
+    padding:9px 15px;border-radius:8px;cursor:pointer;transition:.18s;
+    border:1px solid var(--line-strong);background:transparent;color:var(--muted);
+  }
+  .filter .c{color:var(--brass);margin-left:6px}
+  .filter:hover{color:var(--paper);border-color:var(--line-strong)}
+  .filter.active{background:var(--brass);color:var(--ink-2);border-color:var(--brass)}
+  .filter.active .c{color:var(--ink-2);opacity:.7}
+  .search-row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+  .search{
+    flex:1;min-width:240px;display:flex;align-items:center;gap:10px;
+    background:var(--panel);border:1px solid var(--line-strong);border-radius:10px;padding:0 14px;
+  }
+  .search input{
+    flex:1;background:none;border:none;outline:none;color:var(--paper);
+    font-family:var(--font-body);font-size:.95rem;padding:13px 0;
+  }
+  .search input::placeholder{color:var(--muted)}
+  .search svg{flex-shrink:0;stroke:var(--muted)}
+  .count-tag{font-family:var(--font-mono);font-size:.8rem;color:var(--muted);white-space:nowrap}
+  .count-tag b{color:var(--brass)}
+
+  .pub-list{margin-top:14px;border-top:1px solid var(--line)}
+  .pub{
+    display:grid;grid-template-columns:52px 1fr auto;gap:22px;align-items:baseline;
+    padding:22px 4px;border-bottom:1px solid var(--line);
+    transition:background .2s,padding .2s;
+  }
+  .pub:hover{background:var(--panel);padding-left:14px;padding-right:14px}
+  .pub .idx{font-family:var(--font-mono);font-size:.8rem;color:var(--brass)}
+  .pub .body .ttl{color:var(--paper);font-weight:500;font-size:1.04rem;line-height:1.35}
+  .pub .body .meta{color:var(--muted);font-size:.9rem;margin-top:5px}
+  .pub .body .meta .venue{color:var(--verd)}
+  .pub .tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:220px}
+  .ptag{
+    font-family:var(--font-mono);font-size:.66rem;letter-spacing:.04em;
+    padding:4px 8px;border-radius:5px;border:1px solid var(--line-strong);color:var(--muted);white-space:nowrap;
+  }
+  .ptag.hec{color:var(--brass);border-color:rgba(201,162,75,.4)}
+  .ptag.if{color:var(--verd);border-color:rgba(87,180,168,.35)}
+  .ptag.yr{color:var(--fg)}
+  .empty{padding:50px 0;text-align:center;color:var(--muted);font-family:var(--font-mono);font-size:.9rem}
+
+  /* ---------- two-col cards (editorial / awards) ---------- */
+  .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:3rem}
+  .card{
+    background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:24px;
+    transition:.22s;
+  }
+  .card:hover{border-color:var(--line-strong);transform:translateY(-3px)}
+  .card .k{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .card .k .if{color:var(--verd)}
+  .card .t{color:var(--paper);font-weight:500;margin-top:12px;font-size:1.02rem;line-height:1.4}
+  .card .s{color:var(--muted);font-size:.88rem;margin-top:8px}
+
+  .honors{margin-top:3rem;display:grid;gap:2px}
+  .honor{display:grid;grid-template-columns:120px 1fr;gap:24px;padding:20px 0;border-top:1px solid var(--line);align-items:baseline}
+  .honor .yr{font-family:var(--font-mono);font-size:.82rem;color:var(--brass);letter-spacing:.04em}
+  .honor .d b{color:var(--paper);font-weight:600}
+  .honor .d{color:var(--fg)}
+
+  /* ---------- creds / refs ---------- */
+  .creds-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;margin-top:3rem;align-items:start}
+  .cred-list{list-style:none;display:grid;gap:2px}
+  .cred-list li{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-top:1px solid var(--line);align-items:baseline}
+  .cred-list li .name{color:var(--paper);font-weight:500}
+  .cred-list li .id{font-family:var(--font-mono);font-size:.78rem;color:var(--muted)}
+  .ref-card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;margin-bottom:14px}
+  .ref-card .rn{font-family:var(--font-display);font-size:1.15rem;color:var(--paper);font-weight:500}
+  .ref-card .ra{color:var(--muted);font-size:.9rem;margin-top:4px}
+  .ref-card .re{font-family:var(--font-mono);font-size:.82rem;color:var(--verd);margin-top:8px;display:inline-block}
+  .ref-card .re:hover{color:var(--brass)}
+
+  /* ---------- footer ---------- */
+  footer{border-top:1px solid var(--line);background:var(--ink-2);padding:48px 0 40px}
+  .foot-inner{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+  .foot-inner .fb{font-family:var(--font-display);font-size:1.3rem;color:var(--paper)}
+  .foot-inner .fb span{color:var(--brass)}
+  .foot-inner .fmeta{font-family:var(--font-mono);font-size:.76rem;color:var(--muted);letter-spacing:.05em}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* ---------- responsive ---------- */
+  @media(max-width:900px){
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+    .portrait-frame{order:-1}
+    .about-grid,.creds-grid{grid-template-columns:1fr;gap:36px}
+    .stats-inner{grid-template-columns:repeat(2,1fr)}
+    .stat:nth-child(2){border-right:none}
+    .stat{border-bottom:1px solid var(--line)}
+    .cards{grid-template-columns:1fr}
+  }
+  @media(max-width:620px){
+    .wrap{padding:0 20px}
+    .nav-links{display:none}
+    .nav-links.open{display:flex;position:absolute;top:64px;left:0;right:0;background:var(--ink-2);flex-direction:column;gap:0;border-bottom:1px solid var(--line);padding:8px 20px}
+    .nav-links.open a{padding:13px 0;border-bottom:1px solid var(--line)}
+    .nav-toggle{display:block}
+    .stats-inner{grid-template-columns:1fr 1fr}
+    .pub{grid-template-columns:34px 1fr;gap:14px}
+    .pub .tags{grid-column:2;justify-content:flex-start;max-width:none;margin-top:8px}
+    .honor{grid-template-columns:1fr;gap:6px}
+    .honor .yr{order:-1}
+  }
+  @media(prefers-reduced-motion:reduce){
+    *{scroll-behavior:auto!important}
+    .reveal{opacity:1;transform:none;transition:none}
+    .btn:hover,.card:hover,.chip:hover{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <a href="#top" class="brand">Umm-e-<span>Laila</span></a>
+    <button class="nav-toggle" aria-label="Toggle menu" onclick="document.getElementById('navlinks').classList.toggle('open')">Menu</button>
+    <div class="nav-links" id="navlinks">
+      <a href="#about">About</a>
+      <a href="#experience">Experience</a>
+      <a href="#publications">Publications</a>
+      <a href="#editorial">Editorial</a>
+      <a href="#honors">Honors</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero wrap" id="top">
+  <div class="hero-grid">
+    <div>
+      <span class="eyebrow">HEC Approved Supervisor · Postdoc Researcher</span>
+      <h1>Dr.&nbsp;Umm-<em>e</em>-Laila</h1>
+      <p class="role">Computer engineer and researcher with <b>two decades</b> across teaching, research, and academic leadership — building <b>machine-learning</b>, <b>open-source</b>, and <b>biomedical computing</b> systems, and mentoring the next generation of engineers.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#publications">Browse research &rarr;</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="portrait-frame">
+      <span class="ring two"></span>
+      <span class="ring"></span>
+      <img class="portrait" src="assets/profile.jpg" alt="Portrait of Dr. Umm-e-Laila" />
+      <span class="badge">Est. career · 2002</span>
+    </div>
+  </div>
+</header>
+
+<!-- STATS -->
+<section class="stats" style="padding:0">
+  <div class="wrap stats-inner">
+    <div class="stat"><div class="num"><b>20</b>+</div><div class="lbl">Years in academia</div></div>
+    <div class="stat"><div class="num"><b>56</b></div><div class="lbl">Research papers</div></div>
+    <div class="stat"><div class="num"><b>7</b></div><div class="lbl">Guest-edited issues</div></div>
+    <div class="stat"><div class="num"><b>4</b></div><div class="lbl">Books authored</div></div>
+    <div class="stat"><div class="num"><b>&rsquo;26</b></div><div class="lbl">Future Leader Award</div></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="wrap reveal">
+  <span class="eyebrow">Profile</span>
+  <h2 class="section-title">A scholar of software, systems &amp; intelligence.</h2>
+  <div class="about-grid">
+    <div class="about-body">
+      <p>Dr. Umm-e-Laila is an Associate Professor and Program Head of Software Engineering at the Institute of Business Management (IoBM), Karachi, and a Postdoc Researcher at Multimedia University, Cyberjaya, Malaysia.</p>
+      <p>Her doctoral and postdoctoral work centres on a universal framework for open-source software adoption in mission-critical IT infrastructure, extended with machine-learning-integrated multicriteria analysis for asset prioritisation. Alongside this, she publishes actively across deep learning for medical imaging, IoT-enabled health systems, visible-light communication, and data mining in engineering education.</p>
+      <p>She is an HEC Approved Supervisor, journal editor, and guest editor for leading Springer, Elsevier, and Wiley special issues — and a recognised voice for women's inclusion in technology.</p>
+      <div class="chips">
+        <span class="chip">Machine Learning &amp; AI</span>
+        <span class="chip">Open-Source Software Adoption</span>
+        <span class="chip">Deep Learning · Medical Imaging</span>
+        <span class="chip">IoT &amp; Smart Health</span>
+        <span class="chip">Visible Light Communication</span>
+        <span class="chip">Data Mining in Education</span>
+        <span class="chip">Generative AI in Higher Education</span>
+      </div>
+    </div>
+    <ul class="highlights">
+      <li><span class="mk">01</span><span>Authored &amp; co-authored 56 peer-reviewed research publications across international and national venues.</span></li>
+      <li><span class="mk">02</span><span>Guest Editor for 7 special issues, including <em>Computers in Human Behavior</em> (IF 9.9).</span></li>
+      <li><span class="mk">03</span><span>Won multiple national &amp; international research funding grants and awards.</span></li>
+      <li><span class="mk">04</span><span>Member of PEC, IEP (Fellow), SAGE, AMUOBA, and multiple boards of faculty &amp; studies.</span></li>
+      <li><span class="mk">05</span><span>Editor of the Pakistan Journal of Engineering, Technology &amp; Sciences (HEC Y).</span></li>
+      <li><span class="mk">06</span><span>Delivered keynotes and chaired conference sessions across national &amp; international forums.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="wrap reveal">
+  <span class="eyebrow">Trajectory</span>
+  <h2 class="section-title">Twenty years, one throughline.</h2>
+  <p class="lede">From software engineer to program head — a steady climb through teaching, research leadership, and accreditation, anchored in computer engineering.</p>
+  <div class="timeline">
+    <div class="tl-item now">
+      <div class="tl-when">Sept 2023 — Present</div>
+      <div class="tl-role">Associate Professor &amp; Program Head, Software Engineering</div>
+      <div class="tl-org">Institute of Business Management (IoBM), Karachi</div>
+      <div class="tl-note">NCEAC lead for the Software Engineering program; editor of PJETS; ERASMUS (CBHE) focal person; supervisor of BS &amp; MS students; startup concept evaluator at the IoBM Incubation Center.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-when">May 2008 — Sept 2023</div>
+      <div class="tl-role">Assistant Professor, Computer Engineering</div>
+      <div class="tl-org">Sir Syed University of Engineering &amp; Technology</div>
+      <div class="tl-note">Head of the AI research cluster; PhD supervision in deep-learning breast-cancer risk prediction; postgraduate coordinator; coordinator for IIP, Self-IPE, and SAR committees.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-when">Mar 2004 — May 2008</div>
+      <div class="tl-role">Lecturer, Computer Engineering</div>
+      <div class="tl-org">Sir Syed University of Engineering &amp; Technology</div>
+      <div class="tl-note">Course development and delivery, laboratory supervision, and undergraduate project mentoring.</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-when">Jan 2003 — Mar 2004</div>
+      <div class="tl-role">Demonstrator, Computer Engineering</div>
+      <div class="tl-org">Sir Syed University of Engineering &amp; Technology</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-when">Jul 2002 — Dec 2002</div>
+      <div class="tl-role">Software Engineer</div>
+      <div class="tl-org">SMS Security</div>
+      <div class="tl-note">Car tracking &amp; monitoring software in Visual C++; inventory and attendance system on .NET.</div>
+    </div>
+  </div>
+  <p class="lede" style="margin-top:2.2rem">Also served as <strong style="color:var(--fg)">adjunct &amp; visiting faculty</strong> at NED UET, NUST, Bahria University, Iqra University, Indus University, and the Aligarh Institute of Technology — teaching compiler design, software engineering, databases, and business analytics.</p>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications" class="wrap reveal">
+  <div class="pub-head">
+    <div>
+      <span class="eyebrow">The Record</span>
+      <h2 class="section-title">Publications &amp; books.</h2>
+    </div>
+  </div>
+  <div class="pub-controls">
+    <div class="filters" id="filters">
+      <button class="filter active" data-f="all">All <span class="c" data-c="all"></span></button>
+      <button class="filter" data-f="journal-intl">Intl. Journals <span class="c" data-c="journal-intl"></span></button>
+      <button class="filter" data-f="journal-local">National Journals <span class="c" data-c="journal-local"></span></button>
+      <button class="filter" data-f="conference">Conferences <span class="c" data-c="conference"></span></button>
+      <button class="filter" data-f="book">Books &amp; Chapters <span class="c" data-c="book"></span></button>
+    </div>
+    <div class="search-row">
+      <label class="search">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input type="text" id="pubSearch" placeholder="Search by title, venue, or keyword…" aria-label="Search publications" />
+      </label>
+      <span class="count-tag">Showing <b id="showCount">0</b> of <span id="totalCount">0</span></span>
+    </div>
+  </div>
+  <div class="pub-list" id="pubList"></div>
+</section>
+
+<!-- EDITORIAL -->
+<section id="editorial" class="wrap reveal">
+  <span class="eyebrow">Editorial Service</span>
+  <h2 class="section-title">Guest-edited special issues.</h2>
+  <p class="lede">Curating and shepherding themed collections for leading indexed journals.</p>
+  <div class="cards">
+    <div class="card"><div class="k"><span>Computers in Human Behavior</span><span class="if">IF 9.9 · W</span></div><div class="t">Recent Trends &amp; Future Advances in Personalized / Adaptive Ubiquitous Learning</div><div class="s">Elsevier / ScienceDirect · 2024</div></div>
+    <div class="card"><div class="k"><span>Cognition, Technology &amp; Work</span><span class="if">IF 2.8 · W</span></div><div class="t">Human-Machine Collaboration and Employee Productivity</div><div class="s">Springer · 2023–2024</div></div>
+    <div class="card"><div class="k"><span>Mobile Networks &amp; Applications</span><span class="if">IF 2.3 · W</span></div><div class="t">Ubiquitous Computing Entity-aware Data Management on Mobile Devices</div><div class="s">Springer · 2023–2024</div></div>
+    <div class="card"><div class="k"><span>Intl. J. of Data Science &amp; Analytics</span><span class="if">IF 2.4 · X</span></div><div class="t">Innovative Hardware and Architectures for Ubiquitous Data Science</div><div class="s">Springer · 2023–2024</div></div>
+    <div class="card"><div class="k"><span>Microwave &amp; Optical Tech. Letters</span><span class="if">IF 1.3 · W</span></div><div class="t">New Frontiers in Flexible &amp; Reconfigurable Fiber Optic Networks</div><div class="s">Wiley-Blackwell</div></div>
+    <div class="card"><div class="k"><span>Computing and Informatics</span><span class="if">IF 0.7 · W</span></div><div class="t">Crowdsourcing &amp; Swarm Intelligence of AI Techniques in Software Testing</div><div class="s">Slovak Academy of Sciences · 2024–2025</div></div>
+    <div class="card"><div class="k"><span>EAI Transactions on Smart Cities</span><span class="if">EAI</span></div><div class="t">Impact of Social Sensing in Smart Cities</div><div class="s">European Alliance for Innovation · 2024–2025</div></div>
+    <div class="card"><div class="k"><span>Reviewer &amp; PC Member</span><span class="if">10+ venues</span></div><div class="t">INMIC, ICONICS, GCWOC, BioData Mining, IMTIC, AJET &amp; more</div><div class="s">Manuscript peer review for international journals &amp; conferences</div></div>
+  </div>
+</section>
+
+<!-- HONORS -->
+<section id="honors" class="wrap reveal">
+  <span class="eyebrow">Recognition</span>
+  <h2 class="section-title">Awards &amp; honors.</h2>
+  <div class="honors">
+    <div class="honor"><div class="yr">2026</div><div class="d"><b>Future Leader Award</b> — Torchbearers of Knowledge category, ITCN Asia &amp; Global CISO Forum.</div></div>
+    <div class="honor"><div class="yr">2026</div><div class="d"><b>IoBM Recognition Award</b> for co-authoring a book publication.</div></div>
+    <div class="honor"><div class="yr">2025</div><div class="d"><b>NRPU Reviewer</b> — National Research Programme for Universities.</div></div>
+    <div class="honor"><div class="yr">2024–25</div><div class="d"><b>Editor</b>, Pakistan Journal of Engineering, Technology &amp; Sciences (HEC Y). Technical committee member, <i>Societal Transformation: AI &amp; Big Data</i> (Iqra University).</div></div>
+    <div class="honor"><div class="yr">2024</div><div class="d"><b>Keynote Speaker</b> — “Empowering Women: How Technology Enables Women's Inclusion,” IEP, International Women's Day.</div></div>
+    <div class="honor"><div class="yr">2023–25</div><div class="d"><b>Board of Faculty member</b>, FMIST, Begum Nusrat Bhutto Women's University Sukkur · <b>Elected Local Council Member</b>, IEP Electrical &amp; Allied, Karachi.</div></div>
+    <div class="honor"><div class="yr">Ongoing</div><div class="d">Session chair and jury member across national &amp; international conferences (IEEC, IMTIC, MACS, ICETBEST, Iqra FYP Showcase).</div></div>
+  </div>
+</section>
+
+<!-- CREDENTIALS + CONTACT -->
+<section id="contact" class="wrap reveal">
+  <span class="eyebrow">Credentials &amp; Contact</span>
+  <h2 class="section-title">Certifications, memberships &amp; references.</h2>
+  <div class="creds-grid">
+    <div>
+      <ul class="cred-list">
+        <li><span class="name">Registered Engineer — PEC</span><span class="id">Comp/2524</span></li>
+        <li><span class="name">Fellow Member — IEP</span><span class="id">F-2040/KAR-177</span></li>
+        <li><span class="name">Life Member — AMUOBA</span><span class="id">L-1346</span></li>
+        <li><span class="name">Member — SAGE</span><span class="id">Sindh Assoc. of Graduate Engineers</span></li>
+        <li><span class="name">Sun Certified Java Programmer</span><span class="id">SCJP</span></li>
+        <li><span class="name">Sun Certified Web Component Developer</span><span class="id">SCWCD</span></li>
+        <li><span class="name">Microsoft Certified Professional</span><span class="id">MCP</span></li>
+      </ul>
+      <p class="lede" style="margin-top:1.8rem"><strong style="color:var(--fg)">Technical expertise:</strong> Java (OOP, Swing, Servlets, JSP), Python, C++, .NET.</p>
+    </div>
+    <div>
+      <div class="ref-card">
+        <div class="rn">Dr. Faheem Khan</div>
+        <div class="ra">Dept. of Computer Engineering, Gachon University, South Korea</div>
+        <a class="re" href="mailto:faheem@gachon.ac.kr">faheem@gachon.ac.kr</a>
+      </div>
+      <div class="ref-card">
+        <div class="rn">Prof. Dr. Najeed Ahmed Khan</div>
+        <div class="ra">Dept. of Computer Science &amp; IT, NED University of Engineering &amp; Technology</div>
+        <a class="re" href="mailto:najeed@neduet.edu.pk">najeed@neduet.edu.pk</a>
+      </div>
+      <p class="lede" style="margin-top:1.4rem;font-size:.9rem">Add your own email, LinkedIn, or Google Scholar link here — edit the reference cards in <code style="font-family:var(--font-mono);color:var(--verd)">index.html</code>.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot-inner">
+    <div class="fb">Dr. Umm-e-<span>Laila</span></div>
+    <div class="fmeta">Computer Scientist · Researcher · Educator — Karachi, PK</div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Publication data ---------- */
+const PUBS = [
+  // International Journals
+  {t:"Editorial: Innovative Hardware and Architectures for Ubiquitous Data Science",v:"Intl. Journal of Data Science and Analytics",y:2025,type:"journal-intl",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 3.4"}]},
+  {t:"Advancing Early Diagnosis: Breast Cancer Cell Segmentation with Deep Learning and Transfer Learning",v:"Computing and Informatics",y:2025,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 0.7"}]},
+  {t:"Prediction of Coronavirus Inhibitors in Drug Discovery through Deep Learning",v:"IECE Transactions on Advanced Computing and Systems",y:2025,type:"journal-intl",tags:[]},
+  {t:"Editorial: Ubiquitous Computing Entity-aware Data Management on Mobile Devices",v:"Mobile Networks and Applications",y:2024,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 2.3"}]},
+  {t:"Automated Brain Tumor Identification in Biomedical Radiology Images: A Multi-Model Ensemble Deep Learning Approach",v:"Applied Sciences (MDPI)",y:2024,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 2.4"}]},
+  {t:"Mitigation of Inter-Cell Interference using MIMO in Visible Light Communication",v:"Fluctuation and Noise Letters",y:2023,type:"journal-intl",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 1.6"}]},
+  {t:"Multiple Brain Tumor Classification with Dense CNN Architecture Using Brain MRI Images",v:"Life (MDPI)",y:2023,type:"journal-intl",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 3.2"}]},
+  {t:"Capacity Optimization of MISO System in Inter-cell Interference of Visible Light Communication",v:"Wireless Communications and Mobile Computing",y:2022,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 2.1"}]},
+  {t:"An Ensemble Approach to Predict Early-Stage Diabetes Risk Using Machine Learning: An Empirical Study",v:"Sensors (MDPI)",y:2022,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 3.8"}]},
+  {t:"Mission-Critical Open Source Software Adoption Model Validation using PLS-SEM",v:"Journal of Software: Evolution and Process",y:2022,type:"journal-intl",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 1.9"}]},
+  {t:"Framework for Identification of Critical Factors for OSS Adoption in Mission-Critical IT Infrastructure",v:"IETE Journal of Research",y:2021,type:"journal-intl",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 1.9"}]},
+  {t:"Investigating Learning Outcomes in Engineering Education with Data Mining",v:"Computer Applications in Engineering Education",y:2020,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 2.1"}]},
+  {t:"Trends of Open Source Software in Mission-Critical IT Services Infrastructure Adoption",v:"J. of Mechanics of Continua and Mathematical Sciences",y:2020,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Real-Time Door Security System with Three-Point Authentication",v:"J. of Mechanics of Continua and Mathematical Sciences",y:2020,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Increasing the Efficiency of a Smart Patient Room Using the Internet of Things (IoT)",v:"3C Tecnología",y:2019,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Advanced Modulation Scheme for Visible Light Communication",v:"Indian Journal of Science and Technology",y:2019,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Optimization of Power to Achieve Intended Capacity in Inter-cell Interference of VLC Networks",v:"Indian Journal of Science and Technology",y:2019,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Comparison of Open Source Maturity Models",v:"Procedia Computer Science",y:2017,type:"journal-intl",tags:[]},
+  {t:"A Framework for the Interconnection of CAN-based Critical Care Units",v:"Intl. Journal of Advanced Information Technology (IJAIT)",y:2012,type:"journal-intl",tags:[]},
+
+  // National Journals
+  {t:"Smart AI Bus Travel Planner: Crowd Prediction & Comfort-Aware Recommendation for Public Transport",v:"Intl. Journal of Computing and Related Technologies",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Energy Optimization through IoT-Enabled Monitoring and Control Mechanisms",v:"ILMA Journal of Technology & Software Management",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"AI in Computer Vision for Identification of Fabric Faults in Textile Production",v:"Sir Syed University Research Journal of Engineering & Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Sustainable IoT-based Solar-Powered Smart Water Consumption Tracking System",v:"Foundation University Journal of Engineering and Applied Sciences",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Enhanced Brain Tumor Detection in MRI: A Comparative Study of Machine Learning Models",v:"Spectrum of Engineering Sciences",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Evaluating the Impact of Quick-Eats on Student Experience and Canteen Operations at IoBM",v:"Journal of Information & Communication Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Data to Diagnosis: Evaluating Machine Learning Algorithms for Predictive Healthcare in Diabetes",v:"VFAST Transactions on Software Engineering",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Contextual Video Analytics & Recommendations through NLP and Graph Machine Learning",v:"Mehran University Research Journal of Engineering and Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 0.7"}]},
+  {t:"Analysis of Energy Consumption in a Federated Learning Based Zero-touch Network",v:"Sir Syed University Research Journal of Engineering & Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Advanced Furniture Sales Forecasting Using Machine Learning and Deep Learning",v:"ILMA Journal of Technology & Software Management",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Machine Learning-Based Mobile Device Resale Price Estimator",v:"J. of Independent Studies and Research Computing",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Implementing Ant Colony Optimization for Multi-Robot Coordination in Unmanned Ground Robots",v:"Sir Syed University Research Journal of Engineering & Technology",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Leveraging ML & DL Models for Proactive Churn Customer Retention",v:"VFAST Transactions on Software Engineering",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"SWEBoK-Based Bibliometric Analysis of Software Engineering",v:"J. of Independent Studies and Research Computing",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"The Impact of Data Mining on Digital Libraries — A Bibliometric Study",v:"VFAST Transactions on Software Engineering",y:2023,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Automated Lip Reading to Predict Visemes using Multimodal CNN with Audio-Visual Features",v:"Journal of Information & Communication Technology",y:2023,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Medical Product Transportation UAV Drone",v:"Journal of Applied Engineering & Technology",y:2022,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Application of Blockchain Technology in the Energy Sector for a Sustainable Future",v:"VAWKUM Transactions on Computer Sciences",y:2022,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Intelligent Outdoor UAV Drone Surveillance",v:"Journal of Information and Communication Technology",y:2022,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Innovative Application for Monitoring Child Behavior Using Play Therapy",v:"University of Sindh Journal of Information and Communication Technology",y:2022,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Short Circuit Analysis of EHT Network and Solutions for De-rated Equipment",v:"New Horizons, IEEEP",y:2019,type:"journal-local",tags:[]},
+  {t:"Verification of Occurrence of Arabic Word",v:"Journal of Information & Communication Technology (Biztek)",y:2008,type:"journal-local",tags:[]},
+
+  // Conferences
+  {t:"A Comparative Study of ML Models for Early Detection of Acute Lymphoblastic Leukemia (ALL)",v:"GCWOC, University of Malaga, Spain",y:2024,type:"conference",tags:[]},
+  {t:"Smart Care: Effective Online Medical System",v:"4th Intl. Conf. on Engineering & Applied Natural Sciences, Konya, Turkey",y:2023,type:"conference",tags:[]},
+  {t:"Real-Time Door Security System with Three-Point Authentication",v:"RTCSE 2020, University of Hawaii, USA",y:2020,type:"conference",tags:[]},
+  {t:"Increasing the Efficiency of a Smart Patient Room Using IoT",v:"IMCES 2019, Mon Tresor, Mauritius",y:2019,type:"conference",tags:[]},
+  {t:"Advanced Modulation Scheme for Visible Light Communication",v:"IMCES 2019, Mon Tresor, Mauritius",y:2019,type:"conference",tags:[]},
+  {t:"Optimization of Power to Achieve Intended Capacity in Inter-cell Interference of VLC",v:"IMCES 2019, Mon Tresor, Mauritius",y:2019,type:"conference",tags:[]},
+  {t:"Comparative Analysis for a Real-Time Face Recognition System Using Raspberry Pi",v:"ICSIMA 2017, IIU Putrajaya, Malaysia",y:2017,type:"conference",tags:[]},
+  {t:"Comparison of Open Source Maturity Models",v:"IAIT 2016, University of Macau, China",y:2016,type:"conference",tags:[]},
+  {t:"Using Keystroke-Level Model to Analyze Advanced iOS Optimization Techniques",v:"CICSYN 2012, Phuket, Thailand",y:2012,type:"conference",tags:[{k:"hec",v:"IEEE"}]},
+  {t:"Vital Signs Data Aggregation and Transmission over Controller Area Network (CAN)",v:"ICCSEA 2012, New Delhi, India",y:2012,type:"conference",tags:[]},
+  {t:"Using Keystroke-Level Model for the Analysis of iOS Optimization Techniques",v:"ICITST 2011, Abu Dhabi, UAE",y:2011,type:"conference",tags:[]},
+  {t:"Investment Supervision in the Stock Market",v:"ICCAIE 2010, Kuala Lumpur, Malaysia",y:2010,type:"conference",tags:[{k:"hec",v:"IEEE"}]},
+  {t:"Framework for Open Source Software Adoption in Pakistan",v:"CISSE 09, Bridgeport, USA",y:2009,type:"conference",tags:[]},
+  {t:"Trends of Open Source Software Adoption in Pakistan",v:"Intl. Conf. on Media and Social Change, University of Karachi",y:2008,type:"conference",tags:[]},
+  {t:"Mathematical Model of Open Source Software Adoption in Pakistan",v:"ICOSST 2007, Lahore, Pakistan",y:2007,type:"conference",tags:[]},
+
+  // Books & Chapters
+  {t:"Facilitating Global Collaboration and Knowledge Sharing in Higher Education With Generative AI",v:"IGI Global — Edited Book",y:2024,type:"book",tags:[{k:"hec",v:"Editor"}]},
+  {t:"The Impact and Integration of AI: From Research to Realization",v:"IGI Global — Edited Book",y:2024,type:"book",tags:[{k:"hec",v:"Editor"}]},
+  {t:"The Foundations and Future of AI: Methods, Models, and Machine Intelligence",v:"Ongoing Book Project",y:2025,type:"book",tags:[{k:"if",v:"In progress"}]},
+  {t:"Artificial Intelligence in Practice: Driving Innovation Across Sectors",v:"Ongoing Book Project",y:2025,type:"book",tags:[{k:"if",v:"In progress"}]},
+  {t:"Leveraging Generative AI for Cross-Cultural Knowledge Exchange in Higher Education",v:"Chapter — Facilitating Global Collaboration… (IGI Global)",y:2024,type:"book",tags:[{k:"hec",v:"Chapter"}]},
+  {t:"Innovative Teaching Methodology in Higher Education with Generative AI — Engineering Education in Developing Countries",v:"Chapter — Facilitating Global Collaboration… (IGI Global)",y:2024,type:"book",tags:[{k:"hec",v:"Chapter"}]},
+];
+
+const listEl = document.getElementById('pubList');
+const searchEl = document.getElementById('pubSearch');
+let currentFilter = 'all';
+
+// counts
+const counts = {all:PUBS.length};
+PUBS.forEach(p=>counts[p.type]=(counts[p.type]||0)+1);
+document.querySelectorAll('.c').forEach(c=>{c.textContent=counts[c.dataset.c]||0});
+document.getElementById('totalCount').textContent = PUBS.length;
+
+function render(){
+  const q = searchEl.value.trim().toLowerCase();
+  const items = PUBS
+    .filter(p=>currentFilter==='all'||p.type===currentFilter)
+    .filter(p=>!q||(p.t+' '+p.v).toLowerCase().includes(q));
+  listEl.innerHTML = '';
+  if(!items.length){
+    listEl.innerHTML='<div class="empty">No publications match that search.</div>';
+    document.getElementById('showCount').textContent=0;
+    return;
+  }
+  items.forEach((p,i)=>{
+    const el = document.createElement('div');
+    el.className='pub';
+    const tags = p.tags.map(t=>`<span class="ptag ${t.k}">${t.v}</span>`).join('');
+    el.innerHTML = `
+      <div class="idx">${String(i+1).padStart(2,'0')}</div>
+      <div class="body">
+        <div class="ttl">${p.t}</div>
+        <div class="meta"><span class="venue">${p.v}</span></div>
+      </div>
+      <div class="tags"><span class="ptag yr">${p.y}</span>${tags}</div>`;
+    listEl.appendChild(el);
+  });
+  document.getElementById('showCount').textContent=items.length;
+}
+
+document.querySelectorAll('.filter').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+    btn.classList.add('active');
+    currentFilter = btn.dataset.f;
+    render();
+  });
+});
+searchEl.addEventListener('input',render);
+render();
+
+// close mobile menu on click
+document.querySelectorAll('#navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+
+// reveal on scroll
+const io = new IntersectionObserver((entries)=>{
+  entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}});
+},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
