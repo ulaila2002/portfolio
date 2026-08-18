@@ -184,7 +184,8 @@
   .pub .body .ttl .lk{display:inline-block;margin-left:6px;color:var(--purple);font-weight:700;opacity:.55;transition:opacity .18s,transform .18s}
   .pub .body .ttl a.tlk:hover .lk{opacity:1;transform:translate(2px,-2px)}
   .pub .body .meta{color:var(--muted);font-size:.9rem;margin-top:5px}
-  .pub .body .meta .venue{color:var(--purple-600);font-weight:500}
+  .pub .body .meta a.venue{color:var(--purple-600);font-weight:500;transition:color .18s}
+  .pub .body .meta a.venue:hover{color:var(--purple);text-decoration:underline}
   .pub .body .meta .cite{color:var(--purple);font-weight:600;margin-left:10px;white-space:nowrap}
   .pub .body .meta .cite:hover{text-decoration:underline}
   .pub-cat{display:flex;align-items:baseline;gap:12px;margin:38px 0 6px;padding-top:24px;border-top:2px solid var(--line-2)}
@@ -462,7 +463,7 @@
     <span class="eyebrow">Selected Work</span>
     <h2 class="title">Publications &amp; books</h2>
     <p class="lede">A searchable index of 56 peer-reviewed papers plus authored and edited books.</p>
-    <a class="cite-callout" href="https://scholar.google.com/citations?user=wib1gQkAAAAJ&hl=en" target="_blank" rel="noopener">📈 Cited <b>780+</b> times · view live on Google Scholar ↗</a>
+    <a class="cite-callout" href="https://scholar.google.com/citations?user=wib1gQkAAAAJ&hl=en" target="_blank" rel="noopener">📈 Cited <b id="citeTotalA">789</b> times · view live on Google Scholar ↗</a>
     <div class="pub-controls">
       <div class="filters" id="filters">
         <button class="filter active" data-f="all">All <span class="c" data-c="all"></span></button>
@@ -502,7 +503,7 @@
           </a>
           <a class="cd" href="https://scholar.google.com/citations?user=wib1gQkAAAAJ&hl=en" target="_blank" rel="noopener">
             <span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 3 1 9l11 6 9-4.9V17h2V9L12 3zM5 13.2v3.3l7 3.8 7-3.8v-3.3l-7 3.8-7-3.8z"/></svg></span>
-            <span><span class="ck">Google Scholar</span><br><span class="cv">Dr. Umme Laila · 780+ cites</span></span>
+            <span><span class="ck">Google Scholar</span><br><span class="cv" id="citeTotalB">Dr. Umme Laila · 789 cites</span></span>
           </a>
           <a class="cd" href="https://www.linkedin.com/search/results/people/?keywords=Dr%20Umme%20Laila" target="_blank" rel="noopener">
             <span class="ci"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H16.6v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9V9z"/></svg></span>
@@ -612,14 +613,34 @@ PUBS.forEach(p=>counts[p.type]=(counts[p.type]||0)+1);
 document.querySelectorAll('.c').forEach(c=>c.textContent=counts[c.dataset.c]||0);
 document.getElementById('totalCount').textContent=PUBS.length;
 function sch(t){return 'https://scholar.google.com/scholar?q='+encodeURIComponent('"'+t+'"');}
+/* Journal / venue link: use an explicit homepage (p.j) if set, else a web search for the venue name. */
+function venLink(p){return p.j || ('https://www.google.com/search?q='+encodeURIComponent(p.v));}
+/* ---- Citation totals (auto-calculated) ----
+   Per-paper counts live in the optional `c:` field of each PUBS entry.
+   TOTAL_CITES is the verified live figure from Google Scholar and is used as the
+   headline number until per-paper counts are filled in (Scholar blocks automated
+   look-ups, so counts must be entered by hand from the profile). As you add `c:`
+   values, the site will prefer the calculated sum automatically. */
+const TOTAL_CITES=789;            // verified on Google Scholar, Aug 2026
+const CITES_ASOF="Aug 2026";
+const sumCites=PUBS.reduce((s,p)=>s+(typeof p.c==='number'?p.c:0),0);
+const totalCites=sumCites>0?sumCites:TOTAL_CITES;
 function pubRow(p,i){
   const tags=p.tags.map(t=>`<span class="ptag ${t.k}">${t.v}</span>`).join('');
   const title=p.u?`<a class="tlk" href="${p.u}" target="_blank" rel="noopener">${p.t}<span class="lk">\u2197</span></a>`:p.t;
-  const cite=`<a class="cite" href="${sch(p.t)}" target="_blank" rel="noopener" title="View citation count on Google Scholar">Cited by \u00b7 Scholar \u2197</a>`;
+  const venue=`<a class="venue" href="${venLink(p)}" target="_blank" rel="noopener" title="View journal / venue">${p.v}</a>`;
+  const citeText=(typeof p.c==='number')?`Cited by ${p.c} \u2197`:`Cited by \u00b7 Scholar \u2197`;
+  const cite=`<a class="cite" href="${sch(p.t)}" target="_blank" rel="noopener" title="View citation count on Google Scholar">${citeText}</a>`;
   return `<div class="pub"><div class="idx">${String(i).padStart(2,'0')}</div>
-    <div class="body"><div class="ttl">${title}</div><div class="meta"><span class="venue">${p.v}</span>${cite}</div></div>
+    <div class="body"><div class="ttl">${title}</div><div class="meta"><span class="venue-wrap">${venue}</span>${cite}</div></div>
     <div class="ptags"><span class="ptag yr">${p.y}</span>${tags}</div></div>`;
 }
+/* Push the calculated total into the two headline spots. */
+(function(){
+  const set=(id,txt)=>{const el=document.getElementById(id);if(el)el.textContent=txt;};
+  set('citeTotalA', totalCites.toLocaleString());
+  set('citeTotalB', 'Dr. Umme Laila \u00b7 '+totalCites.toLocaleString()+' cites');
+})();
 function render(){
   const q=searchEl.value.trim().toLowerCase();
   const base=PUBS.filter(p=>!q||(p.t+' '+p.v).toLowerCase().includes(q));
