@@ -721,8 +721,18 @@ document.getElementById('contactForm').addEventListener('submit', async (e) => {
     btn.disabled = false;
   }
 });
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
-document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+/* Reveal-on-scroll. threshold:0 so even a tall section (like Publications) reveals
+   as soon as any part enters the viewport — a large threshold could never be met on
+   small screens, leaving the section invisible and un-tappable. */
+const revealEls=document.querySelectorAll('.reveal');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:0,rootMargin:"0px 0px -8% 0px"});
+  revealEls.forEach(el=>io.observe(el));
+  /* Fail-safe: never let content stay hidden if the observer misses anything. */
+  setTimeout(()=>revealEls.forEach(el=>el.classList.add('in')),1500);
+}else{
+  revealEls.forEach(el=>el.classList.add('in'));
+}
 </script>
 </body>
 </html>
