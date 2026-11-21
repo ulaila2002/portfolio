@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Dr. Umm-e-Laila — Computer Scientist & Researcher</title>
+<title>Engr. Dr. Umm-e-Laila — Computer Scientist & Researcher</title>
 <!-- Favicons -->
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="icon" href="favicon.ico" sizes="any" />
@@ -11,7 +11,7 @@
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <meta name="theme-color" content="#6d28d9" />
-<meta name="description" content="Dr. Umm-e-Laila — Associate Professor, HEC Approved Supervisor, and Postdoc Researcher. 20+ years in computer engineering, AI/ML, and open-source software research with 56 peer-reviewed publications." />
+<meta name="description" content="Engr. Dr. Umm-e-Laila — Professor & Program Head of Software Engineering at IoBM, HEC Approved Supervisor, and Postdoc Researcher. 20+ years in computer engineering, AI/ML, and open-source software research with 61 peer-reviewed publications." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
@@ -86,7 +86,7 @@
   .pill .dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 3px rgba(34,197,94,.18);animation:pulse 2.2s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
   .hero h1{
-    font-family:var(--display);font-weight:700;font-size:clamp(3rem,7.8vw,6rem);line-height:.94;
+    font-family:var(--display);font-weight:700;font-size:clamp(2.8rem,7.2vw,5.6rem);line-height:.94;
     letter-spacing:-.045em;margin:1.6rem 0 0;
   }
   .hero h1 .accent{color:var(--purple);display:block}
@@ -146,6 +146,16 @@
   .edu .inst{font-family:var(--display);font-size:1.3rem;font-weight:700;color:var(--ink);letter-spacing:-.02em}
   .edu .deg{color:var(--ink-soft);margin-top:4px}
   .edu .th{color:var(--muted);font-size:.9rem;margin-top:6px;font-style:italic}
+
+  /* ---- honors & awards ---- */
+  #honors{background:var(--bg-alt);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .honors-grid{margin-top:3rem;display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  .honor-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;transition:.22s}
+  .honor-card:hover{border-color:var(--line-2);box-shadow:0 24px 44px -30px rgba(60,30,120,.4)}
+  .honor-card h3{font-family:var(--display);font-size:1.2rem;font-weight:700;color:var(--ink);margin-bottom:14px;display:flex;align-items:center;gap:10px}
+  .honor-card ul{list-style:none;display:grid;gap:10px}
+  .honor-card li{font-size:.94rem;color:var(--ink-soft);padding-left:18px;position:relative;line-height:1.45}
+  .honor-card li::before{content:"";position:absolute;left:0;top:8px;width:6px;height:6px;border-radius:50%;background:var(--purple)}
 
   /* ---- focus / expertise ---- */
   .focus-grid{margin-top:3rem;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -237,7 +247,7 @@
   @media(max-width:920px){
     .hero-inner{grid-template-columns:1fr;gap:44px}
     .hero-photo{order:-1;justify-self:start}
-    .about-grid,.contact-grid{grid-template-columns:1fr;gap:38px}
+    .about-grid,.contact-grid,.honors-grid{grid-template-columns:1fr;gap:38px}
     .focus-grid{grid-template-columns:1fr 1fr}
     .exp{grid-template-columns:1fr;gap:16px}
   }
@@ -257,7 +267,7 @@
   @media(prefers-reduced-motion:reduce){
     *{scroll-behavior:auto!important;animation:none!important}
     .reveal{opacity:1;transform:none;transition:none}
-    .btn:hover,.stat:hover,.focus:hover,.exp:hover,.cd:hover{transform:none}
+    .btn:hover,.stat:hover,.focus:hover,.exp:hover,.cd:hover,.honor-card:hover{transform:none}
   }
 </style>
 </head>
@@ -272,6 +282,7 @@
         <a href="#about">About</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
+        <a href="#honors">Honors</a>
         <a href="#publications">Publications</a>
         <a href="#contact">Contact</a>
       </div>
@@ -298,7 +309,7 @@
         <span class="meta-label">Professor · Computer Science / 2026</span>
         <span class="pill"><span class="dot"></span> Open to collaboration</span>
       </div>
-      <h1>Dr. Umm-e-Laila<span class="accent">research into impact.</span></h1>
+      <h1>Engr. Dr. Umm-e-Laila<span class="accent">research into impact.</span></h1>
       <p class="hero-intro">Professor &amp; Program Head of Software Engineering at IoBM, HEC Approved Supervisor, and Postdoc Researcher — two decades building machine-learning, open-source, and biomedical computing systems, and mentoring the engineers who come next.</p>
       <div class="hero-cta">
         <a class="btn btn-primary" href="CV_UmmeLaila.pdf" target="_blank" rel="noopener">&darr; Download CV</a>
@@ -307,7 +318,7 @@
     </div>
     <div class="hero-photo">
       <span class="blob"></span>
-      <img src="assets/profile.jpg" alt="Portrait of Dr. Umm-e-Laila" />
+      <img src="assets/profile.jpg" alt="Portrait of Engr. Dr. Umm-e-Laila" />
       <div class="photo-tag"><div class="n">20+ years</div><div class="l">Research &amp; teaching</div></div>
     </div>
   </div>
@@ -321,12 +332,12 @@
     <div class="about-grid">
       <div class="about-body">
         <p>I'm a computer engineer and researcher based in Karachi, currently Professor and Program Head of Software Engineering at the Institute of Business Management and a Postdoc Researcher at Multimedia University, Malaysia.</p>
-        <p>My doctoral and postdoctoral work builds a universal framework for open-source software adoption in mission-critical IT infrastructure, extended with machine-learning-integrated multicriteria analysis. Alongside it I publish across deep learning for medical imaging, IoT-enabled health systems, visible-light communication, and data mining in engineering education.</p>
-        <p>I'm an HEC Approved Supervisor, a journal editor, and a guest editor for Springer, Elsevier, and Wiley special issues — and an advocate for women's inclusion in technology.</p>
+        <p>My doctoral and postdoctoral work builds a universal framework for open-source software adoption in mission-critical IT infrastructure, extended with machine-learning-integrated AHP multicriteria analysis for asset prioritization. Alongside it I publish across deep learning for medical imaging, IoT-enabled health systems, visible-light communication, and data mining in engineering education.</p>
+        <p>I'm an HEC Approved Supervisor, a journal editor (PJETS &amp; JCAI), and a guest editor for Springer, Elsevier, and Wiley special issues — and an advocate for women's inclusion in technology.</p>
       </div>
       <div class="stats">
         <div class="stat"><div class="num">20+</div><div class="lbl">Years in academia</div></div>
-        <div class="stat"><div class="num">56</div><div class="lbl">Research papers</div></div>
+        <div class="stat"><div class="num">61</div><div class="lbl">Research papers</div></div>
         <div class="stat"><div class="num">7</div><div class="lbl">Guest-edited issues</div></div>
         <div class="stat"><div class="num">4</div><div class="lbl">Books authored</div></div>
       </div>
@@ -341,18 +352,28 @@
     <h2 class="title">Experience</h2>
     <div class="exp-list">
       <div class="exp">
-        <div class="when">Sept 2023 – Present<span class="org">Institute of Business Management</span></div>
+        <div class="when">July 2026 – Present<span class="org">Institute of Business Management</span></div>
         <div>
-          <div class="role">Professor &amp; Program Head, Software Engineering<span class="type">Promoted from Associate Professor · 2026</span></div>
+          <div class="role">Professor &amp; Program Head, Software Engineering<span class="type">Promoted from Associate Professor · July 2026</span></div>
           <ul>
-            <li>Program Head for Software Engineering and Computer Engineering; NCEAC lead, coordinator, and internal auditor for the accreditation council visit.</li>
-            <li>Editor of the Pakistan Journal of Engineering, Technology &amp; Sciences (HEC Y); reviews, recommends, and designs new research projects and publications.</li>
+            <li>Professor in the Computer Science Department and Program Head for Software Engineering; NCEAC lead, coordinator, and internal auditor for accreditation visits.</li>
+            <li>Editor of the Pakistan Journal of Engineering, Technology &amp; Sciences (PJETS, HEC Y Category) and Associate Editor of the Journal of Cognition and Artificial Intelligence (JCAI).</li>
             <li>Supervises BS &amp; MS students; ERASMUS (CBHE) focal person for national and international funding applications.</li>
-            <li>Member of the Board of Faculty (BoF) and Board of Studies (BoS) in the Computer Science department.</li>
-            <li>Serves on the Interfaith Harmony Committee, the MS-CS AT team, and the course-code modification committee.</li>
-            <li>Startup concept evaluator at the IoBM Incubation Center; leads departmental and faculty seminars and interdisciplinary collaboration.</li>
+            <li>Member of the Board of Faculty (BoF), Board of Studies (BoS), Interfaith Harmony Committee, MS-CS AT team, and Course Code Modification Committee.</li>
+            <li>Startup concept evaluator at the IoBM Incubation Center; leads departmental seminars and interdisciplinary research collaborations.</li>
           </ul>
           <div class="tags"><span class="tag">Professor</span><span class="tag">Program Head</span><span class="tag">Accreditation · NCEAC</span><span class="tag">Editorial</span><span class="tag">Supervision</span><span class="tag">ERASMUS Grants</span></div>
+        </div>
+      </div>
+      <div class="exp">
+        <div class="when">Sept 2023 – June 2026<span class="org">Institute of Business Management</span></div>
+        <div>
+          <div class="role">Associate Professor &amp; Program Head, Software Engineering<span class="type">Full-time</span></div>
+          <ul>
+            <li>Led the Software Engineering program curriculum, NCEAC accreditation compliance, and academic quality assurance.</li>
+            <li>Reviewed, recommended, and designed new research projects and peer-reviewed publications while supervising BS and MS theses.</li>
+          </ul>
+          <div class="tags"><span class="tag">Associate Professor</span><span class="tag">Software Engineering</span><span class="tag">Research Supervision</span></div>
         </div>
       </div>
       <div class="exp">
@@ -360,30 +381,30 @@
         <div>
           <div class="role">Assistant Professor, Computer Engineering<span class="type">Full-time</span></div>
           <ul>
-            <li>Head of the Artificial Intelligence research cluster; supervised PhD work on deep-learning breast-cancer risk prediction.</li>
-            <li>Postgraduate coordinator; coordinator for IIP, Self-IPE, and SAR committees; A.T./P.T. member for MS/PhD programs.</li>
+            <li>Head of the Artificial Intelligence research cluster; supervised PhD research on deep-learning approaches to predict early-stage breast cancer risk.</li>
+            <li>Postgraduate coordinator; coordinator for Industrial Interaction Program (IIP), Self-IPE, and SAR committees; A.T./P.T. evaluator for MS/PhD programs.</li>
             <li>Reviewed and designed research projects and publications; supervised BS final-year projects.</li>
           </ul>
-          <div class="tags"><span class="tag">Machine Learning</span><span class="tag">Research Lead</span><span class="tag">Curriculum</span><span class="tag">Mentorship</span></div>
+          <div class="tags"><span class="tag">Machine Learning</span><span class="tag">AI Cluster Lead</span><span class="tag">Curriculum</span><span class="tag">Mentorship</span></div>
         </div>
       </div>
       <div class="exp">
-        <div class="when">Mar 2004 – May 2008<span class="org">Sir Syed University of Eng. &amp; Tech.</span></div>
+        <div class="when">Jan 2003 – May 2008<span class="org">Sir Syed University of Eng. &amp; Tech.</span></div>
         <div>
-          <div class="role">Lecturer &amp; Demonstrator, Computer Engineering<span class="type">Full-time</span></div>
+          <div class="role">Lecturer (Mar 2004 – May 2008) &amp; Demonstrator (Jan 2003 – Mar 2004)<span class="type">Full-time</span></div>
           <ul>
-            <li>Course development and delivery across core computer engineering subjects; laboratory supervision.</li>
+            <li>Course development and delivery across core computer engineering subjects; supervision of laboratory sessions.</li>
             <li>Undergraduate and postgraduate project mentoring; departmental and faculty seminar contributions.</li>
           </ul>
           <div class="tags"><span class="tag">Teaching</span><span class="tag">Labs</span><span class="tag">C++ / Java</span></div>
         </div>
       </div>
       <div class="exp">
-        <div class="when">Jul 2002 – Dec 2002<span class="org">SMS Security</span></div>
+        <div class="when">July 2002 – Dec 2002<span class="org">SMS Security</span></div>
         <div>
           <div class="role">Software Engineer<span class="type">Industry</span></div>
           <ul>
-            <li>Built car tracking &amp; monitoring software in Visual C++.</li>
+            <li>Worked on car tracking &amp; monitoring software in Visual C++.</li>
             <li>Developed an inventory and attendance system on .NET.</li>
           </ul>
           <div class="tags"><span class="tag">Visual C++</span><span class="tag">.NET</span><span class="tag">Systems</span></div>
@@ -405,7 +426,7 @@
         <div>
           <div class="inst">Multimedia University, Cyberjaya</div>
           <div class="deg">Postdoc Researcher — Malaysia</div>
-          <div class="th">“Enhancing OSS Adoption Decisions in Mission-Critical IT Infrastructure with ML-Integrated AHP Multicriteria Analysis for Asset Prioritization”</div>
+          <div class="th">“Enhancing Open Source Software Adoption Decisions in Mission-Critical IT Infrastructure with Machine Learning-Integrated AHP Multicriteria Analysis for Asset Prioritization”</div>
         </div>
       </div>
       <div class="edu">
@@ -420,7 +441,7 @@
         <div class="yr">2004 – 2007</div>
         <div>
           <div class="inst">Sir Syed University of Eng. &amp; Technology</div>
-          <div class="deg">M.E. Computer Engineering (Software Engineering, thesis-based)</div>
+          <div class="deg">Master of Engineering in Computer Engineering (Software Engineering, thesis-based)</div>
           <div class="th">Thesis: “Adoption of OSS in Pakistan”</div>
         </div>
       </div>
@@ -428,7 +449,7 @@
         <div class="yr">1998 – 2002</div>
         <div>
           <div class="inst">Sir Syed University of Eng. &amp; Technology</div>
-          <div class="deg">B.Sc. Computer Engineering — Karachi</div>
+          <div class="deg">Bachelor of Science in Computer Engineering — Karachi</div>
         </div>
       </div>
     </div>
@@ -444,14 +465,45 @@
     <div class="focus-grid">
       <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg></div><h3>Machine Learning &amp; AI</h3><p>Ensemble methods, deep learning, and predictive analytics for real-world decision problems.</p></div>
       <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7V4h16v3M9 20h6M12 4v16"/></svg></div><h3>Open-Source Software Adoption</h3><p>Frameworks and maturity models for OSS in mission-critical IT infrastructure.</p></div>
-      <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div><h3>Biomedical Imaging</h3><p>CNN architectures for brain-tumor and cancer detection from radiology images.</p></div>
+      <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg></div><h3>Biomedical Imaging</h3><p>CNN architectures for brain-tumor, kidney-disease, and cancer detection from radiology images.</p></div>
       <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9zM2 9h2M2 15h2M20 9h2M20 15h2M9 2v2M15 2v2M9 20v2M15 20v2"/></svg></div><h3>IoT &amp; Smart Health</h3><p>Connected patient rooms, CAN-based critical care, and sensor-driven monitoring.</p></div>
       <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18M3 12h18"/></svg></div><h3>Visible Light Communication</h3><p>MIMO/MISO capacity optimization and inter-cell interference mitigation.</p></div>
       <div class="focus"><div class="fi"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19V5a2 2 0 0 1 2-2h9l5 5v11a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M8 10h6M8 14h8"/></svg></div><h3>Generative AI in Education</h3><p>Cross-cultural knowledge exchange and innovative teaching methodologies.</p></div>
     </div>
     <div class="tags" style="margin-top:2rem">
-      <span class="tag">Python</span><span class="tag">Java · Swing · JSP</span><span class="tag">C++</span><span class="tag">.NET</span>
-      <span class="tag">Deep Learning</span><span class="tag">CNNs</span><span class="tag">PLS-SEM</span><span class="tag">AHP</span><span class="tag">Data Mining</span>
+      <span class="tag">Python</span><span class="tag">Java · OOP · Swing · Servlets · JSP</span><span class="tag">C++</span><span class="tag">.NET</span>
+      <span class="tag">Deep Learning</span><span class="tag">Big Data &amp; Data Mining</span><span class="tag">PLS-SEM</span><span class="tag">AHP</span><span class="tag">IoT</span>
+    </div>
+  </div>
+</section>
+
+<!-- HONORS, GOVERNANCE & CERTIFICATIONS -->
+<section id="honors" class="reveal">
+  <div class="wrap">
+    <span class="eyebrow">Recognition &amp; Service</span>
+    <h2 class="title">Honors, governance &amp; credentials</h2>
+    <p class="lede">Awards, academic leadership boards, editorial service, and professional engineering certifications.</p>
+    <div class="honors-grid">
+      <div class="honor-card">
+        <h3>Awards &amp; Distinctions</h3>
+        <ul>
+          <li><strong>Future Leader Award 2026</strong> — Tech Education &amp; Academia category at ITCN Asia (September 2026).</li>
+          <li><strong>Future Leader Award 2026</strong> — Torchbearers of Knowledge category at ITCN Asia &amp; Global CISO Forum (February 2026).</li>
+          <li><strong>Excellence Award</strong> — Presented by Mayor Karachi Murtaza Wahab at the Salam Karachi Event for exceptional performance and contribution (August 2026).</li>
+          <li><strong>Book Publication Award 2026</strong> — Honored by the Institute of Business Management (IoBM) for co-authoring edited book publications.</li>
+          <li><strong>Keynote &amp; Invited Speaker</strong> — Keynote on <em>“Empowering Women: How Technology Enables Women's Inclusion”</em> (IEP Center, March 2024) and speaker at IEEE-SSUET WIE Digital Diva.</li>
+        </ul>
+      </div>
+      <div class="honor-card">
+        <h3>Governance, Editorial &amp; Certifications</h3>
+        <ul>
+          <li><strong>Member of the Senate</strong> — Shaheed Mir Sikandar Zehri University (SMSZU), Khuzdar, Balochistan.</li>
+          <li><strong>Expert Member, Board of Faculty (FMIST)</strong> — Begum Nusrat Bhutto Women’s University, Sukkur; Reviewer for HEC NRPU 2025.</li>
+          <li><strong>Editorial Leadership</strong> — Editor of PJETS (HEC Y); Associate Editor of JCAI; Advisory Board Member of Societal Transformation AI &amp; Big Data Journal (Iqra University).</li>
+          <li><strong>Conference Session Chair &amp; Organizer</strong> — ICETBEST 2026, IMTIC'25, MACS-15 (Organizing Committee &amp; Chair), IEEC 2025/2023, IBDC 2025/2024, INMIC 2024.</li>
+          <li><strong>Professional Memberships &amp; Certifications</strong> — PEC Registered Engineer (Comp/2524), Fellow IEP (F-2040/KAR-177), Life Member AMUOBA (L-1346), SAGE, SCJP, SCWCD, and Microsoft Certified Professional (MCP).</li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -461,7 +513,7 @@
   <div class="wrap">
     <span class="eyebrow">Selected Work</span>
     <h2 class="title">Publications &amp; books</h2>
-    <p class="lede">A searchable index of 56 peer-reviewed papers plus authored and edited books.</p>
+    <p class="lede">A searchable index of 61 peer-reviewed papers plus authored and edited books.</p>
     <a class="cite-callout" href="https://scholar.google.com/citations?user=wib1gQkAAAAJ&hl=en" target="_blank" rel="noopener">📈 Cited <b>780+</b> times · view live on Google Scholar ↗</a>
     <div class="pub-controls">
       <div class="filters" id="filters">
@@ -532,13 +584,15 @@
 
 <footer>
   <div class="wrap foot-inner">
-    <div class="fb">Dr. Umm-e-<span>Laila</span></div>
+    <div class="fb">Engr. Dr. Umm-e-<span>Laila</span></div>
     <div class="fm">© 2026 · Computer Scientist · Researcher · Educator</div>
   </div>
 </footer>
 
 <script>
 const PUBS=[
+  {t:"A Class-Balanced Ensemble Deep Learning Approach for Robust Multiclass Kidney Disease Classification Using CT Imaging",v:"Memoria Investigaciones en Ingeniería (Vol. 1)",y:2026,type:"journal-intl",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 0.5"}]},
+  {t:"An Explainable Swarm-Optimized Hybrid GRU–Transformer Framework with Wavelet-Based Spatial–Temporal Feature Modeling and Activation Function Analysis for Rainfall Classification across Pakistan's Climatic Regimes",v:"Scientific Reports",y:2026,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 4.9"}],u:"https://doi.org/10.1038/s41598-026-73512-9"},
   {t:"Editorial: Innovative Hardware and Architectures for Ubiquitous Data Science",v:"Intl. Journal of Data Science and Analytics",y:2025,type:"journal-intl",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 3.4"}],u:"https://doi.org/10.1007/s41060-025-00795-y"},
   {t:"Advancing Early Diagnosis: Breast Cancer Cell Segmentation with Deep Learning and Transfer Learning",v:"Computing and Informatics",y:2025,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 0.7"}],u:"https://doi.org/10.31577/cai_2025_2_272"},
   {t:"Prediction of Coronavirus Inhibitors in Drug Discovery through Deep Learning",v:"IECE Transactions on Advanced Computing and Systems",y:2025,type:"journal-intl",tags:[],u:"https://doi.org/10.62762/TACS.2024.974479"},
@@ -553,26 +607,28 @@ const PUBS=[
   {t:"Investigating Learning Outcomes in Engineering Education with Data Mining",v:"Computer Applications in Engineering Education",y:2020,type:"journal-intl",tags:[{k:"hec",v:"HEC W"},{k:"if",v:"IF 2.1"}],u:"https://doi.org/10.1002/cae.22345"},
   {t:"Trends of Open Source Software in Mission-Critical IT Services Infrastructure Adoption",v:"J. of Mechanics of Continua and Mathematical Sciences",y:2020,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.26782/jmcms.2020.08.00058"},
   {t:"Real-Time Door Security System with Three-Point Authentication",v:"J. of Mechanics of Continua and Mathematical Sciences",y:2020,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.26782/jmcms.spl.6/2020.01.00005"},
-  {t:"Increasing the Efficiency of a Smart Patient Room Using the Internet of Things (IoT)",v:"3C Tecnolog\u00eda",y:2019,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}],u:"http://dx.doi.org/10.17993/3ctecno.2019.specialissue2.15-14"},
+  {t:"Increasing the Efficiency of a Smart Patient Room Using the Internet of Things (IoT)",v:"3C Tecnología",y:2019,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}],u:"http://dx.doi.org/10.17993/3ctecno.2019.specialissue2.15-14"},
   {t:"Advanced Modulation Scheme for Visible Light Communication",v:"Indian Journal of Science and Technology",y:2019,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}],u:"https://dx.doi.org/10.17485/ijst/2019/v12i17/144623"},
   {t:"Optimization of Power to Achieve Intended Capacity in Inter-cell Interference of VLC Networks",v:"Indian Journal of Science and Technology",y:2019,type:"journal-intl",tags:[{k:"hec",v:"HEC Y"}],u:"https://dx.doi.org/10.17485/ijst/2019/v12i17/144611"},
   {t:"Comparison of Open Source Maturity Models",v:"Procedia Computer Science",y:2017,type:"journal-intl",tags:[],u:"https://doi.org/10.1016/j.procs.2017.06.033"},
   {t:"A Framework for the Interconnection of CAN-based Critical Care Units",v:"Intl. Journal of Advanced Information Technology (IJAIT)",y:2012,type:"journal-intl",tags:[]},
-  {t:"Smart AI Bus Travel Planner: Crowd Prediction & Comfort-Aware Recommendation for Public Transport",v:"Intl. Journal of Computing and Related Technologies",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://ijcrt.smiu.edu.pk/index.php/smiu/article/view/307"},
+  {t:"Quantum-AI Convergence for Smart Grid Cybersecurity: A Systematic Review of Emerging Technologies, Threats, and Resilient Architectures",v:"International Journal of Innovations in Science & Technology",y:2026,type:"journal-local",tags:[]},
+  {t:"Smart AI Bus Travel Planner: An Intelligent Crowd Prediction and Comfort-Aware Recommendation System for Inter-City Public Transportation",v:"Intl. Journal of Computing and Related Technologies",y:2026,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://ijcrt.smiu.edu.pk/index.php/smiu/article/view/307"},
+  {t:"Feasibility and Data Analytics for Sustainable Water Consumption in Solar-Integrated Systems: A Case Study of Karachi, Pakistan",v:"Technical Journal (UET Taxila)",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://tj.uettaxila.edu.pk/index.php/technical-journal/article/view/2356"},
   {t:"Energy Optimization through IoT-Enabled Monitoring and Control Mechanisms",v:"ILMA Journal of Technology & Software Management",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://ijtsm.ilmauniversity.edu.pk/arc/Vol6/i2/pdf1.pdf"},
-  {t:"AI in Computer Vision for Identification of Fabric Faults in Textile Production",v:"Sir Syed University Research Journal of Engineering & Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.33317/ssurj.683"},
-  {t:"Sustainable IoT-based Solar-Powered Smart Water Consumption Tracking System",v:"Foundation University Journal of Engineering and Applied Sciences",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.33897/fujeas.v5i2.913"},
+  {t:"Applications of Artificial Intelligence in Computer Vision for the Identification of Fabric Faults in Textile Production",v:"Sir Syed University Research Journal of Engineering & Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.33317/ssurj.683"},
+  {t:"Design and Construction of a Sustainable IoT-based Solar Energy Powered Smart Water Consumption Tracking System",v:"Foundation University Journal of Engineering and Applied Sciences",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.33897/fujeas.v5i2.913"},
   {t:"Enhanced Brain Tumor Detection in MRI: A Comparative Study of Machine Learning Models",v:"Spectrum of Engineering Sciences",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://thesesjournal.com/index.php/1/article/view/330"},
   {t:"Evaluating the Impact of Quick-Eats on Student Experience and Canteen Operations at IoBM",v:"Journal of Information & Communication Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://jict.ilmauniversity.edu.pk/arc/Vol19/i1p5"},
   {t:"Data to Diagnosis: Evaluating Machine Learning Algorithms for Predictive Healthcare in Diabetes",v:"VFAST Transactions on Software Engineering",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.21015/vtse.v13i3.2141"},
   {t:"Contextual Video Analytics & Recommendations through NLP and Graph Machine Learning",v:"Mehran University Research Journal of Engineering and Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC X"},{k:"if",v:"IF 0.7"}],u:"https://doi.org/10.22581/muet1982.0220"},
   {t:"Analysis of Energy Consumption in a Federated Learning Based Zero-touch Network",v:"Sir Syed University Research Journal of Engineering & Technology",y:2025,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.33317/ssurj.676"},
-  {t:"Advanced Furniture Sales Forecasting Using Machine Learning and Deep Learning",v:"ILMA Journal of Technology & Software Management",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
-  {t:"Machine Learning-Based Mobile Device Resale Price Estimator",v:"J. of Independent Studies and Research Computing",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.31645/JISRC.24.22.2.11"},
+  {t:"Advanced Furniture Sales Forecasting Using Machine Learning and Deep Learning Techniques",v:"ILMA Journal of Technology & Software Management",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}]},
+  {t:"Machine Learning-Based Mobile Device Resale Price Estimator: A Predictive Analytics Approach",v:"J. of Independent Studies and Research Computing",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.31645/JISRC.24.22.2.11"},
   {t:"Implementing Ant Colony Optimization for Multi-Robot Coordination in Unmanned Ground Robots",v:"Sir Syed University Research Journal of Engineering & Technology",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.33317/ssurj.659"},
   {t:"Leveraging ML & DL Models for Proactive Churn Customer Retention",v:"VFAST Transactions on Software Engineering",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.21015/vtse.v12i4.1928"},
   {t:"SWEBoK-Based Bibliometric Analysis of Software Engineering",v:"J. of Independent Studies and Research Computing",y:2024,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.31645/JISRC.24.22.1.1"},
-  {t:"The Impact of Data Mining on Digital Libraries \u2014 A Bibliometric Study",v:"VFAST Transactions on Software Engineering",y:2023,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.21015/vtse.v11i4.1700"},
+  {t:"The Impact of Data Mining on Digital Libraries — A Bibliometric Study",v:"VFAST Transactions on Software Engineering",y:2023,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.21015/vtse.v11i4.1700"},
   {t:"Automated Lip Reading to Predict Visemes using Multimodal CNN with Audio-Visual Features",v:"Journal of Information & Communication Technology",y:2023,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://jict.ilmauniversity.edu.pk/journal/jict/17.2/1.pdf"},
   {t:"Medical Product Transportation UAV Drone",v:"Journal of Applied Engineering & Technology",y:2022,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.55447/jaet.06.02.72"},
   {t:"Application of Blockchain Technology in the Energy Sector for a Sustainable Future",v:"VAWKUM Transactions on Computer Sciences",y:2022,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://doi.org/10.21015/vtcs.v10i2.1268"},
@@ -580,6 +636,7 @@ const PUBS=[
   {t:"Innovative Application for Monitoring Child Behavior Using Play Therapy",v:"University of Sindh Journal of Information and Communication Technology",y:2022,type:"journal-local",tags:[{k:"hec",v:"HEC Y"}],u:"https://sujo.usindh.edu.pk/index.php/USJICT/article/view/6275"},
   {t:"Short Circuit Analysis of EHT Network and Solutions for De-rated Equipment",v:"New Horizons, IEEEP",y:2019,type:"journal-local",tags:[]},
   {t:"Verification of Occurrence of Arabic Word",v:"Journal of Information & Communication Technology (Biztek)",y:2008,type:"journal-local",tags:[]},
+  {t:"Open Source Software Adoption in Critical Sector IT Organization: An AHP-Based Systematic Method to Assess and Review Critical Factors",v:"10th Intl. Conf. on Engineering, Technologies & Applied Sciences (ICETAS 2026), Bahrain",y:2026,type:"conference",tags:[]},
   {t:"A Comparative Study of ML Models for Early Detection of Acute Lymphoblastic Leukemia (ALL)",v:"GCWOC, University of Malaga, Spain",y:2024,type:"conference",tags:[]},
   {t:"Smart Care: Effective Online Medical System",v:"4th Intl. Conf. on Engineering & Applied Natural Sciences, Konya, Turkey",y:2023,type:"conference",tags:[],u:"https://doi.org/10.59287/as-proceedings.289"},
   {t:"Real-Time Door Security System with Three-Point Authentication",v:"RTCSE 2020, University of Hawaii, USA",y:2020,type:"conference",tags:[]},
@@ -595,12 +652,12 @@ const PUBS=[
   {t:"Framework for Open Source Software Adoption in Pakistan",v:"CISSE 09, Bridgeport, USA",y:2009,type:"conference",tags:[],u:"https://doi.org/10.1007/978-90-481-9112-3_3"},
   {t:"Trends of Open Source Software Adoption in Pakistan",v:"Intl. Conf. on Media and Social Change, University of Karachi",y:2008,type:"conference",tags:[]},
   {t:"Mathematical Model of Open Source Software Adoption in Pakistan",v:"ICOSST 2007, Lahore, Pakistan",y:2007,type:"conference",tags:[]},
-  {t:"Facilitating Global Collaboration and Knowledge Sharing in Higher Education With Generative AI",v:"IGI Global \u2014 Edited Book",y:2024,type:"book",tags:[{k:"hec",v:"Editor"}],u:"https://www.igi-global.com/gateway/book/322784"},
-  {t:"The Impact and Integration of AI: From Research to Realization",v:"IGI Global \u2014 Edited Book",y:2024,type:"book",tags:[{k:"hec",v:"Editor"}],u:"https://www.igi-global.com/book/impact-integration-research-realization/364838"},
-  {t:"The Foundations and Future of AI: Methods, Models, and Machine Intelligence",v:"Ongoing Book Project",y:2025,type:"book",tags:[{k:"if",v:"In progress"}]},
-  {t:"Artificial Intelligence in Practice: Driving Innovation Across Sectors",v:"Ongoing Book Project",y:2025,type:"book",tags:[{k:"if",v:"In progress"}]},
-  {t:"Leveraging Generative AI for Cross-Cultural Knowledge Exchange in Higher Education",v:"Chapter \u2014 Facilitating Global Collaboration\u2026 (IGI Global)",y:2024,type:"book",tags:[{k:"hec",v:"Chapter"}],u:"https://doi.org/10.4018/979-8-3693-0487-7.ch008"},
-  {t:"Innovative Teaching Methodology in Higher Education with Generative AI \u2014 Engineering Education in Developing Countries",v:"Chapter \u2014 Facilitating Global Collaboration\u2026 (IGI Global)",y:2024,type:"book",tags:[{k:"hec",v:"Chapter"}],u:"https://doi.org/10.4018/979-8-3693-0487-7.ch012"}
+  {t:"Facilitating Global Collaboration and Knowledge Sharing in Higher Education With Generative AI",v:"IGI Global — Edited Book",y:2024,type:"book",tags:[{k:"hec",v:"Editor"}],u:"https://www.igi-global.com/gateway/book/322784"},
+  {t:"The Impact and Integration of AI: From Research to Realization",v:"IGI Global — Edited Book",y:2024,type:"book",tags:[{k:"hec",v:"Editor"}],u:"https://www.igi-global.com/book/impact-integration-research-realization/364838"},
+  {t:"The Foundations and Future of AI: Methods, Models, and Machine Intelligence",v:"IGI Global — Ongoing Book Project",y:2026,type:"book",tags:[{k:"if",v:"In progress"}]},
+  {t:"Artificial Intelligence in Practice: Driving Innovation Across Sectors",v:"IGI Global — Ongoing Book Project",y:2026,type:"book",tags:[{k:"if",v:"In progress"}]},
+  {t:"Leveraging Generative AI for Cross-Cultural Knowledge Exchange in Higher Education",v:"Chapter — Facilitating Global Collaboration… (IGI Global)",y:2024,type:"book",tags:[{k:"hec",v:"Chapter"}],u:"https://doi.org/10.4018/979-8-3693-0487-7.ch008"},
+  {t:"Innovative Teaching Methodology in Higher Education with Generative AI — Engineering Education in Developing Countries",v:"Chapter — Facilitating Global Collaboration… (IGI Global)",y:2024,type:"book",tags:[{k:"hec",v:"Chapter"}],u:"https://doi.org/10.4018/979-8-3693-0487-7.ch012"}
 ];
 const SCHOLAR="https://scholar.google.com/citations?user=wib1gQkAAAAJ&hl=en";
 const CATS=[["journal-intl","International Journal Papers"],["journal-local","National Journal Papers"],["conference","Conference Papers"],["book","Books & Chapters"]];
@@ -614,8 +671,8 @@ document.getElementById('totalCount').textContent=PUBS.length;
 function sch(t){return 'https://scholar.google.com/scholar?q='+encodeURIComponent('"'+t+'"');}
 function pubRow(p,i){
   const tags=p.tags.map(t=>`<span class="ptag ${t.k}">${t.v}</span>`).join('');
-  const title=p.u?`<a class="tlk" href="${p.u}" target="_blank" rel="noopener">${p.t}<span class="lk">\u2197</span></a>`:p.t;
-  const cite=`<a class="cite" href="${sch(p.t)}" target="_blank" rel="noopener" title="View citation count on Google Scholar">Cited by \u00b7 Scholar \u2197</a>`;
+  const title=p.u?`<a class="tlk" href="${p.u}" target="_blank" rel="noopener">${p.t}<span class="lk">↗</span></a>`:p.t;
+  const cite=`<a class="cite" href="${sch(p.t)}" target="_blank" rel="noopener" title="View citation count on Google Scholar">Cited by · Scholar ↗</a>`;
   return `<div class="pub"><div class="idx">${String(i).padStart(2,'0')}</div>
     <div class="body"><div class="ttl">${title}</div><div class="meta"><span class="venue">${p.v}</span>${cite}</div></div>
     <div class="ptags"><span class="ptag yr">${p.y}</span>${tags}</div></div>`;
@@ -665,13 +722,15 @@ document.getElementById('contactForm').addEventListener('submit', async (e) => {
 
   // Fallback: no key configured yet -> open the visitor's mail app
   if (!WEB3FORMS_KEY || WEB3FORMS_KEY === "YOUR_ACCESS_KEY_HERE") {
-    const body = encodeURIComponent(msg + "\n\n\u2014 " + name + " (" + email + ")");
+    const body = encodeURIComponent(msg + "
+
+— " + name + " (" + email + ")");
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=Portfolio message from ${encodeURIComponent(name)}&body=${body}`;
     return;
   }
 
   status.className = "cf-status sending";
-  status.textContent = "Sending\u2026";
+  status.textContent = "Sending…";
   btn.disabled = true;
   try {
     const res = await fetch("https://api.web3forms.com/submit", {
@@ -688,7 +747,7 @@ document.getElementById('contactForm').addEventListener('submit', async (e) => {
     const data = await res.json();
     if (data.success) {
       status.className = "cf-status ok";
-      status.textContent = "Thanks \u2014 your message has been sent.";
+      status.textContent = "Thanks — your message has been sent.";
       e.target.reset();
     } else {
       throw new Error(data.message || "Send failed");
