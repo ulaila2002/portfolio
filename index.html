@@ -101,6 +101,11 @@
   .scroll-hint .ln::after{content:"";position:absolute;inset:0;background:var(--purple);animation:slide 2s infinite}
   @keyframes slide{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
 
+  .profile-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.6rem}
+  .profile-links a{font-family:var(--mono);font-size:.76rem;padding:9px 14px;border-radius:9px;border:1px solid var(--line-2);color:var(--purple);background:var(--purple-50);transition:.2s}
+  .profile-links a:hover{background:#fff;transform:translateY(-2px);box-shadow:0 12px 24px -16px rgba(60,30,120,.5)}
+  .foot-links{display:flex;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase}
+  .foot-links a{color:var(--purple)}.foot-links a:hover{text-decoration:underline}
   .hero-photo{position:relative;justify-self:center}
   .hero-photo .blob{position:absolute;inset:-8%;background:linear-gradient(135deg,var(--purple),var(--purple-bright));border-radius:32% 68% 60% 40%/45% 45% 55% 55%;filter:blur(2px);opacity:.16;animation:morph 12s ease-in-out infinite}
   @keyframes morph{0%,100%{border-radius:32% 68% 60% 40%/45% 45% 55% 55%}50%{border-radius:60% 40% 35% 65%/55% 60% 40% 45%}}
@@ -195,6 +200,7 @@
   .pub .body .ttl a.tlk:hover .lk{opacity:1;transform:translate(2px,-2px)}
   .pub .body .meta{color:var(--muted);font-size:.9rem;margin-top:5px}
   .pub .body .meta .venue{color:var(--purple-600);font-weight:500}
+  .pub .body .meta a.venue:hover{text-decoration:underline}
   .pub .body .meta .cite{color:var(--purple);font-weight:600;margin-left:10px;white-space:nowrap}
   .pub .body .meta .cite:hover{text-decoration:underline}
   .pub-cat{display:flex;align-items:baseline;gap:12px;margin:38px 0 6px;padding-top:24px;border-top:2px solid var(--line-2)}
@@ -293,6 +299,9 @@
         <a href="https://orcid.org/0000-0001-8050-5081" target="_blank" rel="noopener" title="ORCID" aria-label="ORCID">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zM8.3 17.6H6.6V9.3h1.7v8.3zM7.4 8.2a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm10.2 9.4h-1.6v-4c0-1.2-.5-2-1.6-2-.9 0-1.3.6-1.5 1.1-.1.2-.1.5-.1.8v4.1h-1.6s0-6.9 0-8.3h1.6v1.2c.2-.4.9-1.1 2.1-1.1 1.5 0 2.7 1 2.7 3.1v5.1z"/></svg>
         </a>
+        <a href="https://www.linkedin.com/in/dr-umm-e-laila-future-leader-award-winner-hec-approved-supervisor-908805b/" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21H16.6v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21H9V9z"/></svg></a>
+        <a href="https://www.researchgate.net/profile/Umme-Laila-2" target="_blank" rel="noopener" title="ResearchGate" aria-label="ResearchGate"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm2.3 14.6-1.9-3h-1v3H10V7.5h2.7c1.7 0 2.9 1 2.9 2.6 0 1.2-.7 2-1.7 2.4l2.1 3.3h-1.7zM12.5 8.8h-1.1v2.6h1.1c.9 0 1.5-.5 1.5-1.3s-.6-1.3-1.5-1.3z"/></svg></a>
+        <a href="https://wa.me/923315129228" target="_blank" rel="noopener" title="WhatsApp" aria-label="WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.1-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.1.1.3 0 .5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.2.1.4.1.6-.1l.7-.9c.2-.2.3-.2.6-.1l1.8.9c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg></a>
         <a href="mailto:Umme.laila@iobm.edu.pk" title="Email" aria-label="Email">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
         </a>
@@ -314,6 +323,14 @@
       <div class="hero-cta">
         <a class="btn btn-primary" href="LailaResume_2026__Nov.pdf" target="_blank" rel="noopener">&darr; Download CV</a>
         <span class="scroll-hint"><span class="ln"></span> Scroll to explore</span>
+      </div>
+      <div class="profile-links">
+        <a href="https://scholar.google.com/citations?user=wib1gQkAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar ↗</a>
+        <a href="https://www.linkedin.com/in/dr-umm-e-laila-future-leader-award-winner-hec-approved-supervisor-908805b/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://www.researchgate.net/profile/Umme-Laila-2" target="_blank" rel="noopener">ResearchGate ↗</a>
+        <a href="https://orcid.org/0000-0001-8050-5081" target="_blank" rel="noopener">ORCID ↗</a>
+        <a href="mailto:Umme.laila@iobm.edu.pk">Email ↗</a>
+        <a href="https://wa.me/923315129228" target="_blank" rel="noopener">WhatsApp ↗</a>
       </div>
     </div>
     <div class="hero-photo">
@@ -512,13 +529,13 @@
       <div class="honor-card">
         <h3>Guest Editorships</h3>
         <ul>
-          <li><strong>Computing and Informatics</strong> (Slovak Academy of Sciences, IF 0.7, HEC W) — <em>Crowdsourcing &amp; Swarm Intelligence of AI Techniques to Software Testing</em>, 2024–25.</li>
-          <li><strong>EAI Endorsed Transactions on Smart Cities</strong> — <em>Impact of Social Sensing in Smart Cities</em>, 2024–25.</li>
-          <li><strong>Mobile Networks and Applications</strong> (Springer, IF 2.3, HEC W) — <em>Ubiquitous Computing Entity-aware Data Management on Mobile Devices</em>, 2023–24.</li>
-          <li><strong>Cognition, Technology &amp; Work</strong> (Springer, IF 2.8, HEC W) — <em>Human-Machine Collaboration and Employee Productivity</em>, 2023–24.</li>
-          <li><strong>Computers in Human Behavior</strong> (ScienceDirect, IF 9.9, HEC W) — <em>Personalized/Adaptive Ubiquitous Learning</em>, 2024.</li>
-          <li><strong>Intl. Journal of Data Science and Analytics</strong> (Springer, IF 2.4, HEC X) — <em>Innovative Hardware and Architectures for Ubiquitous Data Science</em>, 2023–24.</li>
-          <li><strong>Microwave and Optical Technology Letters</strong> (Wiley, IF 1.3, HEC W) — <em>Flexible and Reconfigurable Fiber Optic Networks</em>.</li>
+          <li><strong><a href="https://www.cai.sk/ojs/index.php/cai" target="_blank" rel="noopener" style="color:var(--purple)">Computing and Informatics ↗</a></strong> (Slovak Academy of Sciences, IF 0.7, HEC W) — <em>Crowdsourcing &amp; Swarm Intelligence of AI Techniques to Software Testing</em>, 2024–25.</li>
+          <li><strong><a href="https://publications.eai.eu/index.php/sc" target="_blank" rel="noopener" style="color:var(--purple)">EAI Endorsed Transactions on Smart Cities ↗</a></strong> — <em>Impact of Social Sensing in Smart Cities</em>, 2024–25.</li>
+          <li><strong><a href="https://link.springer.com/journal/11036" target="_blank" rel="noopener" style="color:var(--purple)">Mobile Networks and Applications ↗</a></strong> (Springer, IF 2.3, HEC W) — <em>Ubiquitous Computing Entity-aware Data Management on Mobile Devices</em>, 2023–24.</li>
+          <li><strong><a href="https://link.springer.com/journal/10111" target="_blank" rel="noopener" style="color:var(--purple)">Cognition, Technology &amp; Work ↗</a></strong> (Springer, IF 2.8, HEC W) — <em>Human-Machine Collaboration and Employee Productivity</em>, 2023–24.</li>
+          <li><strong><a href="https://www.sciencedirect.com/journal/computers-in-human-behavior" target="_blank" rel="noopener" style="color:var(--purple)">Computers in Human Behavior ↗</a></strong> (ScienceDirect, IF 9.9, HEC W) — <em>Personalized/Adaptive Ubiquitous Learning</em>, 2024.</li>
+          <li><strong><a href="https://link.springer.com/journal/41060" target="_blank" rel="noopener" style="color:var(--purple)">Intl. Journal of Data Science and Analytics ↗</a></strong> (Springer, IF 2.4, HEC X) — <em>Innovative Hardware and Architectures for Ubiquitous Data Science</em>, 2023–24.</li>
+          <li><strong><a href="https://onlinelibrary.wiley.com/journal/10982760" target="_blank" rel="noopener" style="color:var(--purple)">Microwave and Optical Technology Letters ↗</a></strong> (Wiley, IF 1.3, HEC W) — <em>Flexible and Reconfigurable Fiber Optic Networks</em>.</li>
         </ul>
       </div>
       <div class="honor-card">
@@ -615,6 +632,7 @@
 <footer>
   <div class="wrap foot-inner">
     <div class="fb">Engr. Dr. Umm-e-<span>Laila</span></div>
+    <div class="foot-links"><a href="https://scholar.google.com/citations?user=wib1gQkAAAAJ&hl=en" target="_blank" rel="noopener">Scholar</a><a href="https://www.linkedin.com/in/dr-umm-e-laila-future-leader-award-winner-hec-approved-supervisor-908805b/" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.researchgate.net/profile/Umme-Laila-2" target="_blank" rel="noopener">ResearchGate</a><a href="https://orcid.org/0000-0001-8050-5081" target="_blank" rel="noopener">ORCID</a></div>
     <div class="fm">© 2026 · Computer Scientist · Researcher · Educator</div>
   </div>
 </footer>
@@ -698,13 +716,50 @@ const counts={all:PUBS.length};
 PUBS.forEach(p=>counts[p.type]=(counts[p.type]||0)+1);
 document.querySelectorAll('.c').forEach(c=>c.textContent=counts[c.dataset.c]||0);
 document.getElementById('totalCount').textContent=PUBS.length;
+const VENUES=[
+["Scientific Reports","https://www.nature.com/srep/"],
+["Data Science and Analytics","https://link.springer.com/journal/41060"],
+["Computing and Informatics","https://www.cai.sk/ojs/index.php/cai"],
+["Mobile Networks and Applications","https://link.springer.com/journal/11036"],
+["Applied Sciences","https://www.mdpi.com/journal/applsci"],
+["Fluctuation and Noise","https://www.worldscientific.com/worldscinet/fnl"],
+["Life (MDPI)","https://www.mdpi.com/journal/life"],
+["Wireless Communications and Mobile","https://onlinelibrary.wiley.com/journal/15308677"],
+["Sensors","https://www.mdpi.com/journal/sensors"],
+["Software: Evolution and Process","https://onlinelibrary.wiley.com/journal/20477481"],
+["IETE Journal","https://www.tandfonline.com/journals/tijr20"],
+["Computer Applications in Engineering","https://onlinelibrary.wiley.com/journal/10990542"],
+["Procedia Computer Science","https://www.sciencedirect.com/journal/procedia-computer-science"],
+["Indian Journal of Science","https://indjst.org"],
+["Technical Journal (UET Taxila)","https://tj.uettaxila.edu.pk"],
+["ILMA Journal","https://ijtsm.ilmauniversity.edu.pk"],
+["Journal of Information & Communication","https://jict.ilmauniversity.edu.pk"],
+["Journal of Information and Communication","https://jict.ilmauniversity.edu.pk"],
+["Intl. Journal of Computing and Related","https://ijcrt.smiu.edu.pk"],
+["Spectrum of Engineering Sciences","https://thesesjournal.com"],
+["Mehran University Research Journal","https://publications.muet.edu.pk/index.php/muetrj"],
+["VFAST","https://vfast.org"],
+["VAWKUM","https://vfast.org"],
+["University of Sindh Journal","https://sujo.usindh.edu.pk/index.php/USJICT"],
+["Foundation University Journal","https://fujeas.fui.edu.pk"],
+["Mechanics of Continua","https://www.journalimcms.org"],
+["Independent Studies and Research Computing","https://jisrc.szabist.edu.pk"],
+["Sir Syed University Research Journal","https://doi.org/10.33317/ssurj.683"]
+];
+function venueUrl(v){
+  for(const [k,u] of VENUES){ if(v.includes(k)) return u; }
+  return 'https://scholar.google.com/scholar?q='+encodeURIComponent(v.replace(/\(Vol\.[^)]*\)/,'').split(',')[0]);
+}
 function sch(t){return 'https://scholar.google.com/scholar?q='+encodeURIComponent('"'+t+'"');}
 function pubRow(p,i){
   const tags=p.tags.map(t=>`<span class="ptag ${t.k}">${t.v}</span>`).join('');
-  const title=p.u?`<a class="tlk" href="${p.u}" target="_blank" rel="noopener">${p.t}<span class="lk">↗</span></a>`:p.t;
-  const cite=`<a class="cite" href="${sch(p.t)}" target="_blank" rel="noopener" title="View citation count on Google Scholar">Cited by · Scholar ↗</a>`;
+  const href=p.u||sch(p.t);
+  const title=`<a class="tlk" href="${href}" target="_blank" rel="noopener" title="${p.u?'Open paper':'Find this paper on Google Scholar'}">${p.t}<span class="lk">↗</span></a>`;
+  const isJ=p.type==='journal-intl'||p.type==='journal-local';
+  const venue=isJ?`<a class="venue" href="${venueUrl(p.v)}" target="_blank" rel="noopener" title="Open journal website">${p.v} ↗</a>`:`<span class="venue">${p.v}</span>`;
+  const cite=`<a class="cite" href="${sch(p.t)}" target="_blank" rel="noopener" title="View citation count on Google Scholar">Google Scholar ↗</a>`;
   return `<div class="pub"><div class="idx">${String(i).padStart(2,'0')}</div>
-    <div class="body"><div class="ttl">${title}</div><div class="meta"><span class="venue">${p.v}</span>${cite}</div></div>
+    <div class="body"><div class="ttl">${title}</div><div class="meta">${venue}${cite}</div></div>
     <div class="ptags"><span class="ptag yr">${p.y}</span>${tags}</div></div>`;
 }
 function render(){
@@ -752,9 +807,7 @@ document.getElementById('contactForm').addEventListener('submit', async (e) => {
 
   // Fallback: no key configured yet -> open the visitor's mail app
   if (!WEB3FORMS_KEY || WEB3FORMS_KEY === "YOUR_ACCESS_KEY_HERE") {
-    const body = encodeURIComponent(msg + "
-
-— " + name + " (" + email + ")");
+    const body = encodeURIComponent(msg + "\n\n— " + name + " (" + email + ")");
     window.location.href = `mailto:${CONTACT_EMAIL}?subject=Portfolio message from ${encodeURIComponent(name)}&body=${body}`;
     return;
   }
@@ -789,8 +842,12 @@ document.getElementById('contactForm').addEventListener('submit', async (e) => {
     btn.disabled = false;
   }
 });
+if(!('IntersectionObserver' in window)){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));}
+else{
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+}
+setTimeout(()=>document.querySelectorAll('.reveal:not(.in)').forEach(el=>el.classList.add('in')),2500);
 </script>
 </body>
 </html>
